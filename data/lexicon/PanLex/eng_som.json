@@ -1,0 +1,8963 @@
+{
+    "arabic": [
+        "Af-Carabi",
+        "Carabi",
+        "carabi"
+    ],
+    "ukrainian": [
+        "Yukreeniyaan",
+        "yukreeniyaan"
+    ],
+    "hindi": [
+        "Hindi"
+    ],
+    "faroese": [
+        "Farowsi",
+        "farowsi"
+    ],
+    "polish": [
+        "boolish",
+        "Boolish"
+    ],
+    "afrikaans": [
+        "afrikaanays",
+        "Afrikaanays",
+        "af Afrikaanays"
+    ],
+    "german": [
+        "jarmal",
+        "ʧərmal",
+        "Jarmal"
+    ],
+    "esperanto": [
+        "isberento",
+        "Isberento"
+    ],
+    "danish": [
+        "danmarkays",
+        "Danmarkays"
+    ],
+    "japanese": [
+        "Jabbaaniis",
+        "jabaaniis"
+    ],
+    "latin": [
+        "Laatiin",
+        "laatiin"
+    ],
+    "norwegian": [
+        "noorwiijiyaan",
+        "Af Noorwiijiyaan"
+    ],
+    "serbian": [
+        "Seerbiyaan",
+        "seerbiyaan"
+    ],
+    "bulgarian": [
+        "bulgeeriyaan",
+        "Bulgeeriyaan"
+    ],
+    "indonesian": [
+        "Indunuusiyaan",
+        "indunuusiyaan"
+    ],
+    "kurdish": [
+        "kurdishka",
+        "Kurdishka"
+    ],
+    "albanian": [
+        "Albaaniyaan",
+        "albaaniyaan"
+    ],
+    "swahili": [
+        "sawaaxili",
+        "Sawaaxili"
+    ],
+    "malay": [
+        "Malaay",
+        "malaay"
+    ],
+    "breton": [
+        "Bereton",
+        "bereton"
+    ],
+    "amharic": [
+        "Axmaari",
+        "Amxaari",
+        "Amhari",
+        "amhari"
+    ],
+    "yiddish": [
+        "yadhish",
+        "Yadhish"
+    ],
+    "uzbek": [
+        "Usbakis",
+        "usbakis"
+    ],
+    "gallegan": [
+        "galiisiyaan"
+    ],
+    "azerbaijani": [
+        "azerbaijan",
+        "Azerbaijan"
+    ],
+    "azeri": [
+        "azerbaijan",
+        "Azerbaijan"
+    ],
+    "mongolian": [
+        "mangooli",
+        "Mangooli"
+    ],
+    "tigrinya": [
+        "Tigrinya"
+    ],
+    "croatian": [
+        "koroʼeeshiyaan",
+        "Koro’eeshiyaan",
+        "Koroʼeeshiyaan"
+    ],
+    "portuguese": [
+        "burtaqiis",
+        "Boortaqiis"
+    ],
+    "russian": [
+        "ruushiyaan",
+        "Ruush",
+        "ruʃ"
+    ],
+    "icelandic": [
+        "Ayslandays",
+        "ayslandays"
+    ],
+    "welsh": [
+        "Welsh"
+    ],
+    "bosnian": [
+        "Boosniya",
+        "boosniya"
+    ],
+    "italian": [
+        "Talyani",
+        "Talyaani",
+        "təljani",
+        "talyaani"
+    ],
+    "persian": [
+        "Faarisi",
+        "faarisi"
+    ],
+    "macedonian": [
+        "Masadooniyaan",
+        "masadooniyaan"
+    ],
+    "latvian": [
+        "Laatfiyaan",
+        "laatfiyaan"
+    ],
+    "sinhalese": [
+        "sinhaleys"
+    ],
+    "dutch": [
+        "holandays",
+        "Holandays"
+    ],
+    "hebrew": [
+        "cibri",
+        "Cibri",
+        "Af-hebrow",
+        "af-Hebrow"
+    ],
+    "scots gaelic": [
+        "iskot giilik"
+    ],
+    "scottish gaelic": [
+        "iskot giilik",
+        "Iskot Giilik"
+    ],
+    "kannada": [
+        "kannadays",
+        "Kannadays"
+    ],
+    "chinese": [
+        "shiinees",
+        "Jayniis",
+        "ʃine"
+    ],
+    "maltese": [
+        "maltiis",
+        "Maltiis"
+    ],
+    "hungarian": [
+        "Hangariyaan",
+        "hangariyaan"
+    ],
+    "slovak": [
+        "isloofaak",
+        "Isloofaak"
+    ],
+    "finnish": [
+        "fiinlaandees",
+        "Fiinlaandees"
+    ],
+    "basque": [
+        "basquu",
+        "Basquu"
+    ],
+    "kirghiz": [
+        "Kirgiis",
+        "kirgiis"
+    ],
+    "somali": [
+        "af Soomaali",
+        "af somaali",
+        "Af-Soomaali",
+        "Soomaaliga",
+        "Soomaali"
+    ],
+    "marathi": [
+        "maarati",
+        "Maarati"
+    ],
+    "belarusian": [
+        "Beleruusiyaan",
+        "beleruusiyaan"
+    ],
+    "punjabi": [
+        "Bunjaabi",
+        "bunjaabi"
+    ],
+    "urdu": [
+        "urduu",
+        "Urduu",
+        "Af-Carabi"
+    ],
+    "irish gaelic": [
+        "ayrish"
+    ],
+    "spanish": [
+        "isbaanish",
+        "ispaniʃ",
+        "Isbaanish"
+    ],
+    "greek": [
+        "giriik",
+        "Giriik"
+    ],
+    "kazakh": [
+        "kasaakh"
+    ],
+    "estonian": [
+        "istooniyaan",
+        "Istooniyaan"
+    ],
+    "turkish": [
+        "Turkish"
+    ],
+    "vietnamese": [
+        "Fiitnaamays",
+        "fiitnaamays"
+    ],
+    "bengali": [
+        "Bangaali",
+        "bengaali"
+    ],
+    "swedish": [
+        "swiidhis",
+        "Swiidhis"
+    ],
+    "javanese": [
+        "Jafaaniis",
+        "jafaaniis"
+    ],
+    "romanian": [
+        "Romanka",
+        "romanka"
+    ],
+    "lithuanian": [
+        "lituwaanays",
+        "Lituwaanays"
+    ],
+    "sindhi": [
+        "SINDHI"
+    ],
+    "catalan": [
+        "Katalaan",
+        "katalaan"
+    ],
+    "nepali": [
+        "Nebaali",
+        "nebaali"
+    ],
+    "malayalam": [
+        "Malayalam"
+    ],
+    "french": [
+        "Faransiis",
+        "fərensis",
+        "faransiis"
+    ],
+    "korean": [
+        "kuuriyaan",
+        "Kuuriyaan"
+    ],
+    "tamil": [
+        "Tamiil",
+        "tamiil"
+    ],
+    "uighur": [
+        "UIGHUR"
+    ],
+    "uyghur": [
+        "uighur",
+        "UIGHUR"
+    ],
+    "telugu": [
+        "teluugu",
+        "Teluugu"
+    ],
+    "turkmen": [
+        "turkumaanish",
+        "Turkumaanish"
+    ],
+    "english": [
+        "ingiriis",
+        "Ingriisi",
+        "ɪngris",
+        "ingiriisi",
+        "ɪngrɪs",
+        "Ingiriisi"
+    ],
+    "armenian": [
+        "armeeniyan",
+        "Armeeniyaan"
+    ],
+    "monday": [
+        "Isniin",
+        "isniin"
+    ],
+    "friday": [
+        "Jimco",
+        "ʧɪmʕe",
+        "Jimce"
+    ],
+    "rainbow": [
+        "jeegaan",
+        "qaanso",
+        "caasha carab dheer"
+    ],
+    "apple": [
+        "tufaax"
+    ],
+    "sunday": [
+        "aħd",
+        "axad",
+        "Axad",
+        "aħəd"
+    ],
+    "see": [
+        "arkaa",
+        "arag",
+        "arak",
+        "ʔarag",
+        "ark-"
+    ],
+    "twig": [
+        "arkaa"
+    ],
+    "evening": [
+        "gələb",
+        "fiid",
+        "glb"
+    ],
+    "toy": [
+        "tooy"
+    ],
+    "tree": [
+        "ged",
+        "geːd",
+        "geed"
+    ],
+    "house": [
+        "daar",
+        "aqəl",
+        "aqa",
+        "aqal",
+        "sar",
+        "aql",
+        "guri"
+    ],
+    "word": [
+        "aray",
+        "eray"
+    ],
+    "wikipedia": [
+        "Wikipedia"
+    ],
+    "cloud": [
+        "daruːr",
+        "darur",
+        "daruur",
+        "caad"
+    ],
+    "city": [
+        "məgalo",
+        "balad",
+        "magaalo"
+    ],
+    "town": [
+        "məgalo",
+        "balad",
+        "Magaalo",
+        "magaalo"
+    ],
+    "village": [
+        "tulo",
+        "tuulo"
+    ],
+    "cat": [
+        "dinad",
+        "bissad",
+        "bisad"
+    ],
+    "bat": [
+        "kibili",
+        "fiidmeer kibili",
+        "fiidmeer"
+    ],
+    "thumb": [
+        "suul",
+        "surwaal suul",
+        "surwaal"
+    ],
+    "good": [
+        "fiican",
+        "wənagsən",
+        "wanaːgsan",
+        "wanaagsan",
+        "wacan",
+        "wanaksan"
+    ],
+    "song": [
+        "hees"
+    ],
+    "dialect": [
+        "lahjad"
+    ],
+    "eyelid": [
+        "dabool"
+    ],
+    "door": [
+        "afaaf",
+        "elbeb",
+        "albab",
+        "albaab"
+    ],
+    "flit": [
+        "duul"
+    ],
+    "fly": [
+        "duɣsi",
+        "ulayn",
+        "rafasho",
+        "gilgilasho",
+        "tixsi",
+        "duul",
+        "taxsi"
+    ],
+    "sing": [
+        "gabe",
+        "heesee"
+    ],
+    "dictionary": [
+        "qaamuus",
+        "abwan-ka"
+    ],
+    "tuesday": [
+        "səlasa",
+        "Talaado"
+    ],
+    "wednesday": [
+        "Arbaca",
+        "Arbaco",
+        "arbaco",
+        "arbʕa"
+    ],
+    "thursday": [
+        "χamis",
+        "Khamiis"
+    ],
+    "saturday": [
+        "Sabti",
+        "səbti"
+    ],
+    "clock": [
+        "saacad weyn",
+        "saʕəd"
+    ],
+    "japan": [
+        "Jabaan"
+    ],
+    "i love you": [
+        "Waan ku jeclahay"
+    ],
+    "sun": [
+        "XaTX~ed",
+        "Axd",
+        "Cadceed",
+        "qorrax",
+        "ʕadʼʕeːd",
+        "ɣorah",
+        "ʕedʕəd",
+        "qaraX"
+    ],
+    "and": [
+        "-na",
+        "ijo",
+        "iyo",
+        "o"
+    ],
+    "somalia": [
+        "Astaanta Calanka Soomaaliya",
+        "Soomaaliya"
+    ],
+    "buy": [
+        "iibso",
+        "ibi",
+        "gado"
+    ],
+    "green": [
+        "dog",
+        "casaar",
+        "cagaar"
+    ],
+    "eighty": [
+        "sidetən",
+        "Sideedan"
+    ],
+    "water": [
+        "biyo",
+        "biːyo",
+        "bijo",
+        "waraabin"
+    ],
+    "bird": [
+        "šimbir",
+        "shimbir"
+    ],
+    "father": [
+        "aabo",
+        "abbe",
+        "aba",
+        "aabbe",
+        "ʔaːbo",
+        "abe"
+    ],
+    "bee": [
+        "shinni"
+    ],
+    "tortoise": [
+        "diin"
+    ],
+    "muslim": [
+        "mʉslim"
+    ],
+    "butterfly": [
+        "balambaalis",
+        "balanbaalis"
+    ],
+    "rabbit": [
+        "bakayle"
+    ],
+    "spider": [
+        "caaro",
+        "ʕaro"
+    ],
+    "giraffe": [
+        "geri",
+        "gari"
+    ],
+    "flea": [
+        "booddo",
+        "takfi",
+        "boodo"
+    ],
+    "garlic": [
+        "toon"
+    ],
+    "lion": [
+        "libah",
+        "libaax",
+        "libaħ",
+        "Libaax"
+    ],
+    "frog": [
+        "rah"
+    ],
+    "dung": [
+        "xaar-walwaal"
+    ],
+    "candle": [
+        "shumac"
+    ],
+    "shed light on": [
+        "wax cadeen"
+    ],
+    "shy": [
+        "xishood"
+    ],
+    "plague": [
+        "daacuun"
+    ],
+    "jarbua terapon": [
+        "geedow"
+    ],
+    "sewing machine": [
+        "harqaan"
+    ],
+    "for example": [
+        "tusaale"
+    ],
+    "augustus": [
+        "ogost"
+    ],
+    "spring": [
+        "gu'",
+        "il",
+        "gu’"
+    ],
+    "european union": [
+        "Midowga Yurub"
+    ],
+    "federal republic of germany": [
+        "Jarmal",
+        "Jamhuriyadda Federaalka ee Jarmalka"
+    ],
+    "vocabulary": [
+        "qaamuus"
+    ],
+    "german language": [
+        "jarmal",
+        "Jarmal"
+    ],
+    "lyrics": [
+        "beyd"
+    ],
+    "text": [
+        "beyd"
+    ],
+    "words": [
+        "beyd"
+    ],
+    "tongue": [
+        "carrab",
+        "af",
+        "carab",
+        "Xarab",
+        "'arrab",
+        "ʕarrab"
+    ],
+    "language": [
+        "af",
+        "carab"
+    ],
+    "animal": [
+        "bahal",
+        "bəhəl",
+        "xayawaano",
+        "xayawaan"
+    ],
+    "beast": [
+        "bahal",
+        "xayawaan"
+    ],
+    "red": [
+        "guduud",
+        "ʕəs",
+        "cas",
+        "gaduud",
+        "ʕəsaːn",
+        "casaan",
+        "ʕas",
+        "guduudan"
+    ],
+    "little": [
+        "yar",
+        "yer"
+    ],
+    "small": [
+        "yer",
+        "yar",
+        "jər"
+    ],
+    "where": [
+        "halka",
+        "me",
+        "hagge"
+    ],
+    "nought": [
+        "eber"
+    ],
+    "zero": [
+        "eber"
+    ],
+    "noun": [
+        "magac"
+    ],
+    "substantive": [
+        "magac"
+    ],
+    "denmark": [
+        "Denmark",
+        "Danmaark"
+    ],
+    "always": [
+        "weli",
+        "weligeedba",
+        "həd ijo ʧɪr",
+        "markasta"
+    ],
+    "aye": [
+        "weligeedba",
+        "markasta"
+    ],
+    "forever": [
+        "weligeedba",
+        "markasta"
+    ],
+    "invariably": [
+        "weligeedba",
+        "markasta"
+    ],
+    "permanently": [
+        "weligeedba",
+        "markasta"
+    ],
+    "perpetually": [
+        "weligeedba",
+        "markasta"
+    ],
+    "still": [
+        "weli",
+        "weligeedba",
+        "markasta"
+    ],
+    "at present": [
+        "hadda"
+    ],
+    "now": [
+        "hadda",
+        "ɪmɪnka"
+    ],
+    "india": [
+        "hɪndija",
+        "Hindiya"
+    ],
+    "butter": [
+        "subag",
+        "bʉrʕəd"
+    ],
+    "exercise book": [
+        "xusuus qor"
+    ],
+    "fascicule": [
+        "xusuus qor"
+    ],
+    "folder": [
+        "xusuus qor"
+    ],
+    "notebook": [
+        "xusuus qor",
+        "daftar"
+    ],
+    "volume": [
+        "xusuus qor"
+    ],
+    "banana": [
+        "moos",
+        "mus",
+        "muus"
+    ],
+    "lambswool": [
+        "suuf"
+    ],
+    "wool": [
+        "suuf"
+    ],
+    "ancient": [
+        "qadiimka"
+    ],
+    "former": [
+        "qadiimka"
+    ],
+    "old": [
+        "duq",
+        "kabax",
+        "gabow",
+        "dug",
+        "qadiimka"
+    ],
+    "venerable": [
+        "qadiimka"
+    ],
+    "back": [
+        "dəmb-",
+        "dʉl",
+        "dhabar",
+        "garab"
+    ],
+    "gun": [
+        "buntukh"
+    ],
+    "rifle": [
+        "buntukh"
+    ],
+    "cotton": [
+        "cudbi",
+        "suuf"
+    ],
+    "raw cotton": [
+        "suuf"
+    ],
+    "axe": [
+        "faas",
+        "gudin"
+    ],
+    "hatchet": [
+        "faas",
+        "gʉdn",
+        "gʉdɪn",
+        "gudin"
+    ],
+    "applaud": [
+        "gilgilasho",
+        "rafasho",
+        "ulayn"
+    ],
+    "bang": [
+        "gilgilasho",
+        "rafasho",
+        "ulayn"
+    ],
+    "beat": [
+        "tum-",
+        "dɪl",
+        "ulayn",
+        "rafasho",
+        "gilgilasho",
+        "dil",
+        "kudufo"
+    ],
+    "break": [
+        "gilgilasho",
+        "rafasho",
+        "ʧebi",
+        "ulayn"
+    ],
+    "clap": [
+        "gilgilasho",
+        "rafasho",
+        "ulayn"
+    ],
+    "coin": [
+        "gilgilasho",
+        "rafasho",
+        "ulayn"
+    ],
+    "cream": [
+        "gilgilasho",
+        "rafasho",
+        "ulayn",
+        "labeen"
+    ],
+    "duel": [
+        "gilgilasho",
+        "rafasho",
+        "ulayn"
+    ],
+    "fan": [
+        "gilgilasho",
+        "rafasho",
+        "ulayn"
+    ],
+    "fight": [
+        "dirir",
+        "ulayn",
+        "rafasho",
+        "gilgilasho",
+        "dəgaləmo"
+    ],
+    "hammer": [
+        "tum-",
+        "ulayn",
+        "rafasho",
+        "gilgilasho",
+        "tun",
+        "cuddad",
+        "dʉbbe"
+    ],
+    "hit": [
+        "dɪl",
+        "ulayn",
+        "rafasho",
+        "gilgilasho",
+        "dil",
+        "kudufo"
+    ],
+    "palpitate": [
+        "gilgilasho",
+        "rafasho",
+        "ulayn"
+    ],
+    "pound": [
+        "gilgilasho",
+        "rafasho",
+        "rodol",
+        "ulayn"
+    ],
+    "retreat": [
+        "gilgilasho",
+        "rafasho",
+        "ulayn"
+    ],
+    "scour": [
+        "gilgilasho",
+        "rafasho",
+        "ulayn"
+    ],
+    "scramble": [
+        "gilgilasho",
+        "rafasho",
+        "ulayn"
+    ],
+    "scuffle": [
+        "gilgilasho",
+        "rafasho",
+        "ulayn"
+    ],
+    "slam": [
+        "gilgilasho",
+        "rafasho",
+        "ulayn"
+    ],
+    "strike": [
+        "gilgilasho",
+        "rafasho",
+        "ulayn",
+        "kudufo"
+    ],
+    "thrash": [
+        "gilgilasho",
+        "rafasho",
+        "ulayn"
+    ],
+    "thresh": [
+        "gilgilasho",
+        "rafasho",
+        "ulayn"
+    ],
+    "throb": [
+        "gilgilasho",
+        "rafasho",
+        "ulayn"
+    ],
+    "wallop": [
+        "gilgilasho",
+        "rafasho",
+        "ulayn"
+    ],
+    "whip": [
+        "gilgilasho",
+        "rafasho",
+        "ulayn"
+    ],
+    "bicycle": [
+        "baashkiil",
+        "bushkuleeti",
+        "baskiil",
+        "basgel",
+        "baaskiil"
+    ],
+    "bike": [
+        "baaskiil",
+        "baashkiil",
+        "baskiil"
+    ],
+    "africa": [
+        "Afrika"
+    ],
+    "blooper": [
+        "dhibaato"
+    ],
+    "blunder": [
+        "dhibaato"
+    ],
+    "gaffe": [
+        "dhibaato"
+    ],
+    "miscue": [
+        "dhibaato"
+    ],
+    "oversight": [
+        "dhibaato"
+    ],
+    "slip-up": [
+        "dhibaato"
+    ],
+    "jungle": [
+        "duur",
+        "hawdka",
+        "howd"
+    ],
+    "squirrel": [
+        "tukulush",
+        "dabagaale"
+    ],
+    "tent": [
+        "teendho"
+    ],
+    "snack": [
+        "cunto fudud",
+        "quraac"
+    ],
+    "lithuania": [
+        "Litvaniya",
+        "Lituweeniya"
+    ],
+    "bank": [
+        "bangi"
+    ],
+    "agog": [
+        "barto"
+    ],
+    "curious": [
+        "barto"
+    ],
+    "inquisitive": [
+        "barto"
+    ],
+    "interesting": [
+        "barto"
+    ],
+    "quaint": [
+        "barto"
+    ],
+    "how many": [
+        "neeqa",
+        "imisa"
+    ],
+    "how much": [
+        "neeqa"
+    ],
+    "falcon": [
+        "dafo",
+        "huf",
+        "dhuuryo"
+    ],
+    "hawk": [
+        "dafo",
+        "huf",
+        "dhuuryo"
+    ],
+    "warrior": [
+        "dagaalyahan"
+    ],
+    "hotel": [
+        "huteel",
+        "hʉdel",
+        "hudheel",
+        "hoteel"
+    ],
+    "dragonfly": [
+        "baalkaa-biyood"
+    ],
+    "goose": [
+        "shimbir badeed"
+    ],
+    "orphan": [
+        "agoon"
+    ],
+    "chickenpox": [
+        "busbus"
+    ],
+    "algeria": [
+        "Jasaa'ir",
+        "Aljeeriya"
+    ],
+    "mogadishu": [
+        "Muqdisho",
+        "moqdiʃo"
+    ],
+    "sixty": [
+        "lɪħdn",
+        "lɪħdən",
+        "lidan"
+    ],
+    "snow": [
+        "baraf"
+    ],
+    "destroyed": [
+        "baabi'iyay"
+    ],
+    "ruined": [
+        "baabi'iyay"
+    ],
+    "currently": [
+        "hadda"
+    ],
+    "nowadays": [
+        "hadda"
+    ],
+    "thirsty": [
+        "oomman",
+        "harraadsan oomman",
+        "omən",
+        "harraadsan"
+    ],
+    "beautiful": [
+        "jalaqsan",
+        "aragsan"
+    ],
+    "fair": [
+        "jalaqsan",
+        "aragsan"
+    ],
+    "fine": [
+        "jalaqsan",
+        "aragsan",
+        "ħal"
+    ],
+    "handsome": [
+        "jalaqsan",
+        "aragsan"
+    ],
+    "lovely": [
+        "jalaqsan",
+        "aragsan"
+    ],
+    "pretty": [
+        "jalaqsan",
+        "aragsan"
+    ],
+    "blind": [
+        "indhoole",
+        "caamiye",
+        "indala"
+    ],
+    "autumn": [
+        "dayr"
+    ],
+    "fall": [
+        "dayr",
+        "ɖaʕ",
+        "daʕ"
+    ],
+    "cosmos": [
+        "adduun"
+    ],
+    "universe": [
+        "adduun",
+        "koon"
+    ],
+    "world": [
+        "adduun",
+        "dʉni"
+    ],
+    "hero": [
+        "aar"
+    ],
+    "protagonist": [
+        "aar"
+    ],
+    "window": [
+        "shubaako",
+        "dariishad",
+        "daaqad",
+        "daqəd"
+    ],
+    "very": [
+        "aad",
+        "ad u"
+    ],
+    "mirror": [
+        "mʉrajəd",
+        "muraayad"
+    ],
+    "brolly": [
+        "dalaayad"
+    ],
+    "umbrella": [
+        "dalaayad"
+    ],
+    "raisin": [
+        "sabiib"
+    ],
+    "carbon": [
+        "kaarboon",
+        "dhuxul"
+    ],
+    "charcoal": [
+        "dhuxul"
+    ],
+    "coal": [
+        "dhuxul"
+    ],
+    "earth": [
+        "amud",
+        "Dhul",
+        "ɖʉl"
+    ],
+    "ground": [
+        "amud"
+    ],
+    "soil": [
+        "amud",
+        "ʕid"
+    ],
+    "dust": [
+        "sigo",
+        "boɖ"
+    ],
+    "sand": [
+        "ʕid",
+        "ʕammuːd",
+        "ciid"
+    ],
+    "lake": [
+        "badyaro",
+        "haro",
+        "huːr"
+    ],
+    "mouse": [
+        "wallo",
+        "jiir",
+        "walo",
+        "dooli"
+    ],
+    "french language": [
+        "Faransiis"
+    ],
+    "for": [
+        "ilaa"
+    ],
+    "from": [
+        "ilaa"
+    ],
+    "since": [
+        "ilaa"
+    ],
+    "bed": [
+        "sariir"
+    ],
+    "carrot": [
+        "dabacase"
+    ],
+    "april": [
+        "Abriil",
+        "Bisha Afraad",
+        "Abriile",
+        "abril",
+        "abriil"
+    ],
+    "geneology": [
+        "abtirsən"
+    ],
+    "foreign": [
+        "aʧnabi",
+        "aʧnbi"
+    ],
+    "foreigner": [
+        "aʧnabi",
+        "aʧnbi"
+    ],
+    "fee": [
+        "aʧuro"
+    ],
+    "difficult": [
+        "adəg"
+    ],
+    "you": [
+        "ad",
+        "edin",
+        "adiga",
+        "adi",
+        "ku",
+        "idin",
+        "adigu",
+        "ɪdɪn",
+        "didin",
+        "ʔaʼdiga",
+        "idinku",
+        "iʼdinka"
+    ],
+    "call to prayer": [
+        "adɪm"
+    ],
+    "mouth": [
+        "ʔaf",
+        "af"
+    ],
+    "four": [
+        "afar",
+        "afr",
+        "afər",
+        "afarti",
+        "áfar-ti"
+    ],
+    "forty": [
+        "afərtən",
+        "afrtn"
+    ],
+    "near": [
+        "ħɪg",
+        "mel do",
+        "do",
+        "ag",
+        "ɖow"
+    ],
+    "nearness": [
+        "ag"
+    ],
+    "located": [
+        "al-"
+    ],
+    "stuff": [
+        "alab",
+        "əlab"
+    ],
+    "things": [
+        "alab",
+        "əlab"
+    ],
+    "or": [
+        "ama",
+        "mɪse"
+    ],
+    "command": [
+        "amr",
+        "amar"
+    ],
+    "appeal": [
+        "ambil"
+    ],
+    "america": [
+        "Ameerika",
+        "Mareykanka",
+        "amerika"
+    ],
+    "i": [
+        "an",
+        "ʔani",
+        "ani",
+        "aniga"
+    ],
+    "hut": [
+        "aql",
+        "aqəl"
+    ],
+    "know": [
+        "aqan",
+        "gəro",
+        "ogaːn",
+        "garo"
+    ],
+    "approve": [
+        "gudun",
+        "aqbal"
+    ],
+    "maize": [
+        "galley",
+        "arabɪχi"
+    ],
+    "student": [
+        "ardəj"
+    ],
+    "affair": [
+        "arim-"
+    ],
+    "country": [
+        "arli",
+        "dəl",
+        "wədən"
+    ],
+    "dawn": [
+        "fiid",
+        "aror"
+    ],
+    "morning": [
+        "subəħ",
+        "aror",
+        "subax"
+    ],
+    "wedding": [
+        "aros"
+    ],
+    "bride": [
+        "arosəd"
+    ],
+    "policeman": [
+        "askari"
+    ],
+    "taxes": [
+        "aʃur"
+    ],
+    "barricade": [
+        "awd"
+    ],
+    "block": [
+        "sekəd",
+        "awd"
+    ],
+    "read": [
+        "aχri",
+        "aχriso"
+    ],
+    "study": [
+        "aχriso"
+    ],
+    "only": [
+        "ajumba",
+        "keli au",
+        "qʉʕ ah"
+    ],
+    "day": [
+        "ʕaʃso",
+        "Isniin",
+        "maalin",
+        "malín",
+        "əyan",
+        "malɪn",
+        "Maalin"
+    ],
+    "priest": [
+        "badari"
+    ],
+    "missionary": [
+        "badari"
+    ],
+    "interior": [
+        "gʉd",
+        "miji",
+        "badije"
+    ],
+    "bush": [
+        "miji",
+        "badije"
+    ],
+    "need": [
+        "bahn",
+        "don",
+        "bahən"
+    ],
+    "bucket": [
+        "bəldi"
+    ],
+    "parliament": [
+        "barliman",
+        "baarlamaan"
+    ],
+    "trade": [
+        "tiʧarəd",
+        "bajəʕ mʉʃtari"
+    ],
+    "trader": [
+        "bajəʕ mʉʃtari"
+    ],
+    "sea": [
+        "bad",
+        "bəd"
+    ],
+    "much": [
+        "badan",
+        "farabalan",
+        "bədən"
+    ],
+    "many": [
+        "badan",
+        "farabalan",
+        "bədən"
+    ],
+    "more": [
+        "bədən"
+    ],
+    "become many": [
+        "bədo"
+    ],
+    "half": [
+        "bəɖ"
+    ],
+    "button": [
+        "bəɖəm-"
+    ],
+    "middle": [
+        "bəɖtəm-",
+        "dhex",
+        "ɖeħ"
+    ],
+    "go out": [
+        "beħ"
+    ],
+    "leave": [
+        "fəsəħ",
+        "beħso"
+    ],
+    "escape": [
+        "beħso"
+    ],
+    "police": [
+        "bələjs"
+    ],
+    "permit": [
+        "bənan"
+    ],
+    "fear": [
+        "cabsi",
+        "bəq",
+        "baqdin"
+    ],
+    "teach": [
+        "ɖɪg",
+        "bər"
+    ],
+    "rice": [
+        "bəris"
+    ],
+    "bus": [
+        "bəs"
+    ],
+    "farm": [
+        "bər"
+    ],
+    "garden": [
+        "beer",
+        "bər"
+    ],
+    "plantation": [
+        "bər"
+    ],
+    "crops": [
+        "bəro"
+    ],
+    "tomorrow": [
+        "Berri",
+        "berri",
+        "brri",
+        "berrito",
+        "subax",
+        "aroor"
+    ],
+    "left": [
+        "bɪdɪħ"
+    ],
+    "pay": [
+        "bɪħɪ"
+    ],
+    "rise": [
+        "bɪħɪ"
+    ],
+    "month": [
+        "bil",
+        "ogost",
+        "Bil",
+        "febraayo",
+        "bɪl",
+        "abriil"
+    ],
+    "begin": [
+        "bɪlow"
+    ],
+    "start": [
+        "bɪlow"
+    ],
+    "beginning": [
+        "bɪlow-"
+    ],
+    "iron": [
+        "bir",
+        "bɪr",
+        "xadiid"
+    ],
+    "chief": [
+        "boqor"
+    ],
+    "king": [
+        "ʕəjn",
+        "boqor"
+    ],
+    "sultan": [
+        "suldaan",
+        "boqor"
+    ],
+    "post": [
+        "tir",
+        "bost"
+    ],
+    "brush": [
+        "brʉʃ"
+    ],
+    "book": [
+        "buug",
+        "kitaab",
+        "buuga",
+        "bug"
+    ],
+    "full": [
+        "buXsan",
+        "bʉħ",
+        "buːħsan",
+        "buħ",
+        "daf"
+    ],
+    "mountain": [
+        "buːr",
+        "ɦal",
+        "buur",
+        "bur"
+    ],
+    "hill": [
+        "buːr",
+        "ɦal",
+        "bur"
+    ],
+    "brick": [
+        "ʧaʧur",
+        "leben"
+    ],
+    "kind": [
+        "noʕ",
+        "ʧad"
+    ],
+    "sort": [
+        "noʕ",
+        "ʕəjn",
+        "ʧad"
+    ],
+    "type": [
+        "noʕ",
+        "ʧad"
+    ],
+    "council": [
+        "urur",
+        "ʧamʕijada",
+        "ʃɪr"
+    ],
+    "legislature": [
+        "ʧamʕijada"
+    ],
+    "cut": [
+        "go",
+        "nabar",
+        "ʧar",
+        "goi",
+        "qəjbiʃ",
+        "gur"
+    ],
+    "broken": [
+        "ʧəb"
+    ],
+    "cheap": [
+        "ʧəbən"
+    ],
+    "republic": [
+        "jamhuriyadda",
+        "ʧəmhurija"
+    ],
+    "germany": [
+        "ʧərmal",
+        "Jarmal",
+        "Jarmalka"
+    ],
+    "defeat": [
+        "ʧebiso"
+    ],
+    "rend": [
+        "ʧeħ"
+    ],
+    "january": [
+        "Jannaayo",
+        "Bisha Koobaad",
+        "ʧeniwru",
+        "ʧenʉwəri",
+        "janaayo",
+        "Janaayo"
+    ],
+    "hippopotamus": [
+        "ʧər",
+        "jeer"
+    ],
+    "face": [
+        "ʧeso",
+        "weʧi",
+        "weji"
+    ],
+    "turn": [
+        "wəreg",
+        "ʧeso"
+    ],
+    "like": [
+        "ʧəʕəl"
+    ],
+    "love": [
+        "jaceyl",
+        "jacayl",
+        "ʧəʕəl"
+    ],
+    "body": [
+        "ʧiʕ",
+        "oogo",
+        "ǯid"
+    ],
+    "knee": [
+        "ǯibil",
+        "jilib",
+        "ʧɪlɪb"
+    ],
+    "kneel": [
+        "ʧɪlbo ʧogso"
+    ],
+    "be": [
+        "ʧɪr"
+    ],
+    "stay": [
+        "ʧog"
+    ],
+    "stop": [
+        "ʧogso"
+    ],
+    "july": [
+        "Luuliyo",
+        "Bisha Todobaad",
+        "luuliyo",
+        "ʧuləj"
+    ],
+    "june": [
+        "Bisha Lixaad",
+        "Juun",
+        "juun",
+        "ʧun"
+    ],
+    "judge": [
+        "ʧʉʧ"
+    ],
+    "rain": [
+        "roob",
+        "rob",
+        "daʔ"
+    ],
+    "age": [
+        "wakhti",
+        "daʔ",
+        "sanad"
+    ],
+    "strive": [
+        "dadal"
+    ],
+    "hanging": [
+        "daldalad"
+    ],
+    "fraction": [
+        "dalol"
+    ],
+    "charge": [
+        "danbi"
+    ],
+    "pasturage": [
+        "daq"
+    ],
+    "building": [
+        "dar"
+    ],
+    "can": [
+        "kər",
+        "dasəd"
+    ],
+    "monkey": [
+        "dajer",
+        "daayeer"
+    ],
+    "airplane": [
+        "diyaarad",
+        "dajurəd"
+    ],
+    "after": [
+        "dəmbe",
+        "dədəd"
+    ],
+    "afterwards": [
+        "dəbeto"
+    ],
+    "then": [
+        "dəbeto",
+        "hədə",
+        "mərka"
+    ],
+    "floor": [
+        "dəbəqəd"
+    ],
+    "story": [
+        "ʃeko",
+        "dəbəqəd"
+    ],
+    "wind": [
+        "dubail",
+        "dəbəjl",
+        "dabayl"
+    ],
+    "people": [
+        "dad",
+        "qaran",
+        "dəd"
+    ],
+    "battle": [
+        "dəgal"
+    ],
+    "land": [
+        "dəl",
+        "ɖʉl"
+    ],
+    "bond": [
+        "dəlqad"
+    ],
+    "uphill": [
+        "dəlʕd",
+        "dəlʕəd"
+    ],
+    "celebration": [
+        "dəmaʃəd"
+    ],
+    "desire": [
+        "dəməʕ",
+        "don"
+    ],
+    "later": [
+        "dəmbe"
+    ],
+    "next": [
+        "dəmbe"
+    ],
+    "donkey": [
+        "dəmer",
+        "dameer"
+    ],
+    "zebra": [
+        "dəmer dibəded"
+    ],
+    "dip": [
+        "korʕi",
+        "dər"
+    ],
+    "mix": [
+        "dər"
+    ],
+    "put": [
+        "ɖɪg",
+        "dər"
+    ],
+    "order": [
+        "dərigo"
+    ],
+    "sect": [
+        "dərigo"
+    ],
+    "lesson": [
+        "dəris"
+    ],
+    "government": [
+        "ħukum-",
+        "dəwləd"
+    ],
+    "fox": [
+        "dawaco",
+        "dəʕəw"
+    ],
+    "vixen": [
+        "dawaco",
+        "dəʕəwo"
+    ],
+    "outside": [
+        "debed"
+    ],
+    "live": [
+        "deg"
+    ],
+    "settle": [
+        "ɖɪg",
+        "deg"
+    ],
+    "settlement": [
+        "degmo",
+        "magaalo"
+    ],
+    "quickly": [
+        "degdeg",
+        "dakso"
+    ],
+    "port": [
+        "marsa",
+        "deked"
+    ],
+    "tar": [
+        "demʉr",
+        "demʉre"
+    ],
+    "rank": [
+        "dereco"
+    ],
+    "mat": [
+        "dermo"
+    ],
+    "medicine": [
+        "dewo"
+    ],
+    "tail": [
+        "dib",
+        "dabo"
+    ],
+    "scorpion": [
+        "dabaqaroof",
+        "dib qəloʕ ah"
+    ],
+    "refuse": [
+        "did"
+    ],
+    "forbid": [
+        "did"
+    ],
+    "defense": [
+        "difaʕa"
+    ],
+    "kill": [
+        "qəl",
+        "dil",
+        "dɪl"
+    ],
+    "religion": [
+        "din",
+        "diin"
+    ],
+    "warm": [
+        "dirɪ",
+        "kul",
+        "diːran"
+    ],
+    "december": [
+        "Bisha Laba iyo Tobnaad",
+        "disəmbər",
+        "Diseembar",
+        "diseembar",
+        "dismbr"
+    ],
+    "constitution": [
+        "distor"
+    ],
+    "send": [
+        "gej",
+        "dɪr"
+    ],
+    "export": [
+        "dɪr"
+    ],
+    "pot": [
+        "dɪsti"
+    ],
+    "debate": [
+        "dod"
+    ],
+    "assert": [
+        "dod"
+    ],
+    "challenge": [
+        "la dod"
+    ],
+    "compete": [
+        "la dod"
+    ],
+    "valley": [
+        "dooxo",
+        "doħ"
+    ],
+    "want": [
+        "rəb",
+        "don"
+    ],
+    "choose": [
+        "doro"
+    ],
+    "elect": [
+        "doro"
+    ],
+    "choice": [
+        "doroʃod"
+    ],
+    "driver": [
+        "drəjwel"
+    ],
+    "shop": [
+        "dukan"
+    ],
+    "store": [
+        "dukan"
+    ],
+    "shopkeeper": [
+        "dukanwale",
+        "dukaanle"
+    ],
+    "elders": [
+        "duqo"
+    ],
+    "noon": [
+        "dʉhʉr"
+    ],
+    "over": [
+        "dʉl"
+    ],
+    "dorsal": [
+        "dʉl"
+    ],
+    "women": [
+        "dʉmər"
+    ],
+    "shift": [
+        "dʉw"
+    ],
+    "different from": [
+        "ka dʉwən"
+    ],
+    "often": [
+        "ɖaħoba"
+    ],
+    "few": [
+        "ɖawr",
+        "yer"
+    ],
+    "befall": [
+        "ɖaʕ"
+    ],
+    "happen": [
+        "kiʕi",
+        "ɖaʕ"
+    ],
+    "set": [
+        "ɖaʕ"
+    ],
+    "stone": [
+        "dhagxin",
+        "daʼgaħ",
+        "dhagax",
+        "dagaX",
+        "ḍagah",
+        "ɖəgəħ",
+        "TagaX"
+    ],
+    "give birth": [
+        "ɖəl"
+    ],
+    "be born": [
+        "ɖəlo"
+    ],
+    "complete": [
+        "ɖəm",
+        "ɖən"
+    ],
+    "end": [
+        "ɖəm"
+    ],
+    "all": [
+        "odan",
+        "kʉli",
+        "walba",
+        "ɖən",
+        "dʼammaːn"
+    ],
+    "sour": [
+        "ɖənan"
+    ],
+    "raise": [
+        "kiʕi",
+        "ɖəq"
+    ],
+    "rear": [
+        "ɖəq"
+    ],
+    "finance": [
+        "ɖəqlaha"
+    ],
+    "cloth": [
+        "ɖər"
+    ],
+    "clothes": [
+        "ɖər",
+        "dar"
+    ],
+    "height": [
+        "ɖərər"
+    ],
+    "doctor": [
+        "ɖəχtər",
+        "takhtar"
+    ],
+    "hospital": [
+        "ɖəχtər"
+    ],
+    "deputy": [
+        "ɖebutati"
+    ],
+    "ear": [
+        "Teg",
+        "dheg",
+        "dʼeg",
+        "ɖeg"
+    ],
+    "center": [
+        "ɖeħ"
+    ],
+    "midst": [
+        "ɖeħ"
+    ],
+    "between": [
+        "ɖeħəj"
+    ],
+    "long": [
+        "dʼeːr",
+        "der",
+        "ɖer"
+    ],
+    "tall": [
+        "ɖer"
+    ],
+    "fast": [
+        "som-",
+        "ɖerəj",
+        "dakso"
+    ],
+    "quick": [
+        "ɖerəj"
+    ],
+    "entrust": [
+        "u ɖib"
+    ],
+    "give away": [
+        "u ɖib"
+    ],
+    "hand": [
+        "u ɖib",
+        "gacan",
+        "gaXan",
+        "gəʕəm-",
+        "cudud",
+        "gaʕan"
+    ],
+    "dowry": [
+        "ɖibəd"
+    ],
+    "side": [
+        "hərer",
+        "ɖinaʕ",
+        "bog"
+    ],
+    "die": [
+        "Timo",
+        "ɖɪmo",
+        "dʼimo",
+        "baqti"
+    ],
+    "trees": [
+        "ɖɪr"
+    ],
+    "build": [
+        "ɖɪs"
+    ],
+    "recently": [
+        "ɖowən"
+    ],
+    "approach": [
+        "so ɖowow"
+    ],
+    "draw near": [
+        "so ɖowow"
+    ],
+    "look at": [
+        "eg"
+    ],
+    "partial": [
+        "eħ"
+    ],
+    "area": [
+        "erija"
+    ],
+    "dog": [
+        "eey",
+        "ay",
+        "ʔay",
+        "ej",
+        "ey"
+    ],
+    "disseminate": [
+        "fafij"
+    ],
+    "magician": [
+        "falalow"
+    ],
+    "palestine": [
+        "Falastiin Daanka galbeed iyo Qasa",
+        "falastin"
+    ],
+    "sit down": [
+        "fəɖiso"
+    ],
+    "finger": [
+        "far",
+        "fər"
+    ],
+    "france": [
+        "Faransiis",
+        "fərəns",
+        "Faransiiska",
+        "Faransa",
+        "Jarmal"
+    ],
+    "permission": [
+        "fəsəħ"
+    ],
+    "vacation": [
+        "fəsəħ"
+    ],
+    "february": [
+        "Febraayo",
+        "februwəri",
+        "febrwri",
+        "febraayo",
+        "Bisha Labaad"
+    ],
+    "lamp": [
+        "fenus"
+    ],
+    "cleaver": [
+        "feʃ"
+    ],
+    "bowl": [
+        "ficen"
+    ],
+    "expect": [
+        "fil",
+        "fili"
+    ],
+    "forehead": [
+        "fod"
+    ],
+    "far": [
+        "fog",
+        "mel fog"
+    ],
+    "incense": [
+        "foħ"
+    ],
+    "bow": [
+        "qənso",
+        "fororso",
+        "foror"
+    ],
+    "tin": [
+        "fosto",
+        "teneg"
+    ],
+    "rake": [
+        "frələj"
+    ],
+    "intelligent": [
+        "frid"
+    ],
+    "wise": [
+        "frid"
+    ],
+    "foot": [
+        "fuɖ",
+        "ʕag",
+        "lʉg",
+        "cag",
+        "majin",
+        "lug"
+    ],
+    "execute": [
+        "fuli"
+    ],
+    "perform": [
+        "fuli"
+    ],
+    "mount": [
+        "fulin"
+    ],
+    "ride": [
+        "fulin"
+    ],
+    "open": [
+        "fur",
+        "furan"
+    ],
+    "disconnect": [
+        "fur"
+    ],
+    "divorce": [
+        "fur"
+    ],
+    "low": [
+        "gabən",
+        "gab"
+    ],
+    "short": [
+        "gabi",
+        "yar",
+        "gab"
+    ],
+    "communication": [
+        "gadid"
+    ],
+    "reach": [
+        "gaɖ"
+    ],
+    "car": [
+        "baabuur",
+        "fatuurad",
+        "gaɖi",
+        "babuur",
+        "gaari"
+    ],
+    "intelligence": [
+        "garad"
+    ],
+    "payment": [
+        "gəbati"
+    ],
+    "girl": [
+        "ɪnan",
+        "gəbəɖ"
+    ],
+    "maiden": [
+        "gəbəɖ"
+    ],
+    "daughter": [
+        "gabadh",
+        "ɪnan",
+        "gəbəɖ"
+    ],
+    "enter": [
+        "gəl",
+        "gel"
+    ],
+    "afternoon": [
+        "ʕəsər",
+        "gələb",
+        "fiid"
+    ],
+    "west": [
+        "galbeed",
+        "gəlbed"
+    ],
+    "dispute": [
+        "gər"
+    ],
+    "arm": [
+        "dhudhun",
+        "gacan",
+        "gəʕəm-",
+        "cudud",
+        "gaʕan"
+    ],
+    "camel": [
+        "gel",
+        "həl",
+        "geel"
+    ],
+    "horn": [
+        "ges",
+        "geːs"
+    ],
+    "lead": [
+        "gej"
+    ],
+    "wall": [
+        "gidaar",
+        "gɪdar",
+        "derbi"
+    ],
+    "region": [
+        "gobol"
+    ],
+    "decide": [
+        "tal",
+        "goh"
+    ],
+    "time": [
+        "wəχti",
+        "waqti",
+        "Majladda Time",
+        "kol",
+        "gor",
+        "həd",
+        "bəri",
+        "wakhti",
+        "maalin",
+        "wa",
+        "mər"
+    ],
+    "ostrich": [
+        "gorəjo"
+    ],
+    "move": [
+        "soʕo",
+        "gur"
+    ],
+    "marriage": [
+        "gur"
+    ],
+    "marry": [
+        "gur"
+    ],
+    "courting": [
+        "gurdon"
+    ],
+    "home": [
+        "aqal",
+        "daar",
+        "sar",
+        "guri"
+    ],
+    "moving": [
+        "guris"
+    ],
+    "married": [
+        "gurso"
+    ],
+    "united nations": [
+        "guruməha midobəj",
+        "Qaramada Midoobay",
+        "Jimciyada Qaramada Midoobay"
+    ],
+    "inside": [
+        "gʉd"
+    ],
+    "yes": [
+        "haa",
+        "ha"
+    ],
+    "night": [
+        "haben",
+        "habeːn",
+        "həben",
+        "fiid",
+        "habeen"
+    ],
+    "girls": [
+        "həblo"
+    ],
+    "again": [
+        "hədəna"
+    ],
+    "if": [
+        "hədi"
+    ],
+    "speak": [
+        "hədəl"
+    ],
+    "talk": [
+        "hədəl"
+    ],
+    "gift": [
+        "hədijəd"
+    ],
+    "present": [
+        "hədijəd"
+    ],
+    "remain": [
+        "həɖ"
+    ],
+    "sorghum": [
+        "həɖuɖ"
+    ],
+    "straighten": [
+        "həgaʧi"
+    ],
+    "arrange": [
+        "gojnəj",
+        "həgaʧi"
+    ],
+    "straight": [
+        "hagaksan",
+        "həgag"
+    ],
+    "bolt": [
+        "həndərab"
+    ],
+    "thirst": [
+        "om-",
+        "harad",
+        "hərad"
+    ],
+    "kick": [
+        "hərati"
+    ],
+    "hide": [
+        "hərəg",
+        "san",
+        "harag",
+        "ǯidʼ"
+    ],
+    "however": [
+        "həse ahate"
+    ],
+    "weather": [
+        "cimilo",
+        "həwo"
+    ],
+    "have": [
+        "leh",
+        "həj"
+    ],
+    "hold": [
+        "qad",
+        "qabo",
+        "ħeʧ",
+        "həj"
+    ],
+    "keep": [
+        "həj"
+    ],
+    "find": [
+        "hel"
+    ],
+    "obtain": [
+        "iibso",
+        "hel",
+        "gado"
+    ],
+    "inch": [
+        "hiʃ"
+    ],
+    "meat": [
+        "hɪlɪb",
+        "hilib"
+    ],
+    "here": [
+        "halkan",
+        "ho"
+    ],
+    "halter": [
+        "hogan"
+    ],
+    "front": [
+        "hor"
+    ],
+    "first": [
+        "horəj",
+        "hor",
+        "kowaad"
+    ],
+    "before": [
+        "horəj",
+        "hor"
+    ],
+    "below": [
+        "hos",
+        "hosta"
+    ],
+    "under": [
+        "hos"
+    ],
+    "shelter": [
+        "hoj"
+    ],
+    "mother": [
+        "hooyo",
+        "hoyo",
+        "hojo"
+    ],
+    "weapons": [
+        "hʉb"
+    ],
+    "restaurant": [
+        "hʉdel"
+    ],
+    "imprisonment": [
+        "ħabsi"
+    ],
+    "office": [
+        "ħafis"
+    ],
+    "compensation": [
+        "ħal"
+    ],
+    "family": [
+        "ħas",
+        "xaas"
+    ],
+    "resin": [
+        "ħəbəg",
+        "ħəbəge"
+    ],
+    "putty": [
+        "ħəbəg",
+        "ħəbəge"
+    ],
+    "boundary": [
+        "ħəd"
+    ],
+    "wash": [
+        "ħəl",
+        "mayol",
+        "məjʕ"
+    ],
+    "care": [
+        "ħənano"
+    ],
+    "justice": [
+        "ħəqoq"
+    ],
+    "coast": [
+        "ħieb"
+    ],
+    "support": [
+        "ʕawi",
+        "tiri",
+        "ħeʧ"
+    ],
+    "agreement": [
+        "ħer"
+    ],
+    "political party": [
+        "ħizbi"
+    ],
+    "shut": [
+        "ħɪɖ"
+    ],
+    "tie": [
+        "ħɪɖ"
+    ],
+    "link": [
+        "ħɪɖ"
+    ],
+    "lock": [
+        "qʉfʉl",
+        "ħɪɖ"
+    ],
+    "close": [
+        "ħɪɖ"
+    ],
+    "linked": [
+        "ħɪɖiɖsən"
+    ],
+    "next to": [
+        "ħɪg"
+    ],
+    "kin": [
+        "ħɪgta"
+    ],
+    "mathematics": [
+        "ħɪsab",
+        "xisaab"
+    ],
+    "even": [
+        "ħɪta"
+    ],
+    "strength": [
+        "hog",
+        "ħog",
+        "hogwen"
+    ],
+    "strengthen": [
+        "ħogi"
+    ],
+    "become strong": [
+        "ħogi"
+    ],
+    "livestock": [
+        "ħolo"
+    ],
+    "animals": [
+        "ħolo"
+    ],
+    "freedom": [
+        "madaxbannaani",
+        "ħorijəd",
+        "gobannimo",
+        "xorriyad"
+    ],
+    "govern": [
+        "ħʉkʉmi"
+    ],
+    "bad": [
+        "ħʉm"
+    ],
+    "evil": [
+        "ħʉm"
+    ],
+    "become bad": [
+        "ħʉmado"
+    ],
+    "me": [
+        "i"
+    ],
+    "sell": [
+        "ibi"
+    ],
+    "respect": [
+        "iħtiram"
+    ],
+    "well": [
+        "ʕel",
+        "il"
+    ],
+    "eye": [
+        "ʔil",
+        "il",
+        "indo"
+    ],
+    "son": [
+        "inan",
+        "wil",
+        "wiil"
+    ],
+    "self": [
+        "is"
+    ],
+    "together": [
+        "isu",
+        "wada"
+    ],
+    "ethiopia": [
+        "itobij",
+        "Itoobiya"
+    ],
+    "she": [
+        "e",
+        "ija",
+        "ai",
+        "ijadu"
+    ],
+    "they": [
+        "e",
+        "ija",
+        "ai",
+        "ijygu"
+    ],
+    "england": [
+        "Ingriis",
+        "ɪglan"
+    ],
+    "to": [
+        "ɪla"
+    ],
+    "until": [
+        "ɪla"
+    ],
+    "god": [
+        "Eebe",
+        "Allaah",
+        "Ilaah",
+        "ɪlahəj",
+        "allah",
+        "eebbe",
+        "Waaq"
+    ],
+    "look after": [
+        "ɪlali"
+    ],
+    "forget": [
+        "ɪlawo"
+    ],
+    "child": [
+        "canug",
+        "ɪlme",
+        "caruur"
+    ],
+    "imam": [
+        "ɪmam"
+    ],
+    "come": [
+        "ɪmən",
+        "iman",
+        "kaley",
+        "ɪmi",
+        "kaːley",
+        "mid"
+    ],
+    "boy": [
+        "ɪnən",
+        "wil"
+    ],
+    "although": [
+        "ɪnkəsta"
+    ],
+    "he": [
+        "ɪsəga",
+        "isaga",
+        "u",
+        "ɪsə"
+    ],
+    "school": [
+        "ɪskul",
+        "dugsi"
+    ],
+    "islam": [
+        "ɪslam",
+        "Islaam"
+    ],
+    "independence": [
+        "ɪstiqlal",
+        "madax-bannaanida"
+    ],
+    "italy": [
+        "ɪtalia",
+        "Talyaani",
+        "Talyaaniga"
+    ],
+    "urinate": [
+        "kadi"
+    ],
+    "other": [
+        "kale"
+    ],
+    "force": [
+        "kalif-"
+    ],
+    "confidence": [
+        "kalsoni"
+    ],
+    "stand": [
+        "kaɖ",
+        "kaʕ"
+    ],
+    "shoe": [
+        "kəb"
+    ],
+    "drive": [
+        "kəħəj",
+        "wəd",
+        "keħe"
+    ],
+    "company": [
+        "kəmbəni"
+    ],
+    "able": [
+        "kər"
+    ],
+    "clerk": [
+        "kəreni"
+    ],
+    "cook": [
+        "kug",
+        "bisle",
+        "kəri"
+    ],
+    "any": [
+        "kəst-"
+    ],
+    "each": [
+        "waliba",
+        "kəst-"
+    ],
+    "forest": [
+        "juq",
+        "kayn",
+        "hawd",
+        "kəjn"
+    ],
+    "push": [
+        "keħe",
+        "riħ"
+    ],
+    "bring": [
+        "ken"
+    ],
+    "wheelbarrow": [
+        "gaari gacan",
+        "kerijone"
+    ],
+    "kenya": [
+        "kinij",
+        "Kiiniya",
+        "Kiinya",
+        "Kenya"
+    ],
+    "lease": [
+        "kir"
+    ],
+    "rent": [
+        "kirəjso"
+    ],
+    "stand up": [
+        "kiʕi"
+    ],
+    "kilometer": [
+        "kɪlamɪtər",
+        "kɪlamɪtr"
+    ],
+    "teapot": [
+        "kɪlʕi"
+    ],
+    "class": [
+        "klas"
+    ],
+    "cup": [
+        "koob",
+        "kob"
+    ],
+    "coat": [
+        "koʕ"
+    ],
+    "court": [
+        "koʕ",
+        "maħkamad"
+    ],
+    "hat": [
+        "kofijəd",
+        "koofiyad"
+    ],
+    "basket": [
+        "koləj",
+        "səmbil"
+    ],
+    "colorado": [
+        "kolorado"
+    ],
+    "corner": [
+        "kon"
+    ],
+    "south": [
+        "konfʉr",
+        "koonfur"
+    ],
+    "southern": [
+        "konfʉred"
+    ],
+    "fifth": [
+        "shannaad",
+        "konton"
+    ],
+    "grow": [
+        "kor"
+    ],
+    "above": [
+        "sar",
+        "duša",
+        "kor",
+        "sarəj"
+    ],
+    "put in": [
+        "korʕi",
+        "sar"
+    ],
+    "increase": [
+        "koroʕso"
+    ],
+    "one": [
+        "kodi",
+        "kow",
+        "midki",
+        "hal",
+        "mid-ki",
+        "kob",
+        "mid"
+    ],
+    "christian": [
+        "krɪstan"
+    ],
+    "coolie": [
+        "kuli"
+    ],
+    "unskilled laborer": [
+        "kuli"
+    ],
+    "meet": [
+        "kulm-"
+    ],
+    "who": [
+        "t-uma",
+        "kuma",
+        "k-uma",
+        "tuma"
+    ],
+    "not": [
+        "-ma",
+        "kʉlʉl"
+    ],
+    "thousand": [
+        "kʉn",
+        "kun"
+    ],
+    "chair": [
+        "kursi",
+        "kʉrsi"
+    ],
+    "seat": [
+        "kʉrsi"
+    ],
+    "with": [
+        "la"
+    ],
+    "lack": [
+        "laʕ"
+    ],
+    "without": [
+        "laʕan"
+    ],
+    "second": [
+        "seken",
+        "labad",
+        "ilbiriqsi",
+        "Il biriqsi"
+    ],
+    "twenty": [
+        "labatan",
+        "labatn",
+        "labatonki",
+        "labaatan"
+    ],
+    "but": [
+        "lakin",
+        "mɪse"
+    ],
+    "branch": [
+        "qoləd",
+        "lam-"
+    ],
+    "sheep": [
+        "ido",
+        "ləħ"
+    ],
+    "light": [
+        "fudud",
+        "ləjd"
+    ],
+    "money": [
+        "ləʕəg",
+        "lacag"
+    ],
+    "price": [
+        "qime",
+        "ləʕəg",
+        "qimo"
+    ],
+    "because": [
+        "liʔano"
+    ],
+    "orange": [
+        "liinmacaan",
+        "jaalle",
+        "lin"
+    ],
+    "six": [
+        "lih",
+        "lehdi",
+        "lix",
+        "lehh-di",
+        "lɪħ"
+    ],
+    "milk": [
+        "caanaha",
+        "caano",
+        "lɪs",
+        "mal",
+        "ʕano"
+    ],
+    "cattle": [
+        "san",
+        "loʔ"
+    ],
+    "board": [
+        "loħ"
+    ],
+    "plank": [
+        "loħ"
+    ],
+    "leg": [
+        "luːg",
+        "lʉg",
+        "lug"
+    ],
+    "shake": [
+        "lʉl"
+    ],
+    "gargle": [
+        "lʉqlʉq"
+    ],
+    "daytime": [
+        "maalin",
+        "malɪn"
+    ],
+    "today": [
+        "maanta",
+        "manta",
+        "Maanta"
+    ],
+    "march": [
+        "marʧ",
+        "maarso",
+        "Maarso",
+        "Bisha Saddexaad"
+    ],
+    "responsibility": [
+        "masʔul"
+    ],
+    "coffee shop": [
+        "maχajəd"
+    ],
+    "no": [
+        "maja"
+    ],
+    "head": [
+        "raʕis",
+        "madaħ",
+        "madax",
+        "mədəħ"
+    ],
+    "black": [
+        "mədow",
+        "mado",
+        "madaw",
+        "madow"
+    ],
+    "name": [
+        "magaʕ",
+        "magac",
+        "magaXa",
+        "məgəʕ",
+        "magaX"
+    ],
+    "trowel": [
+        "məles"
+    ],
+    "million": [
+        "məljun",
+        "mɪljən"
+    ],
+    "shovel": [
+        "mənʧərfəd"
+    ],
+    "pickax": [
+        "məndarəg"
+    ],
+    "monsoon": [
+        "mənsun"
+    ],
+    "room": [
+        "məqsɪn",
+        "qol",
+        "məχsin"
+    ],
+    "pass": [
+        "ɖaf",
+        "mər"
+    ],
+    "traverse": [
+        "mər"
+    ],
+    "when": [
+        "gorma",
+        "mərka"
+    ],
+    "american": [
+        "mərəjkən"
+    ],
+    "minutes": [
+        "mərɪʕ"
+    ],
+    "elephant": [
+        "maroodi",
+        "mərodi"
+    ],
+    "snake": [
+        "mas",
+        "məs"
+    ],
+    "mosque": [
+        "masaajid",
+        "məsaʧɪd"
+    ],
+    "mayor": [
+        "duqa",
+        "mojər"
+    ],
+    "mile": [
+        "məjl"
+    ],
+    "relate to": [
+        "məʕamil"
+    ],
+    "treat": [
+        "məʕamil"
+    ],
+    "teacher": [
+        "məʕəlɪm"
+    ],
+    "place": [
+        "mel"
+    ],
+    "maybe": [
+        "meloha"
+    ],
+    "perhaps": [
+        "meloha"
+    ],
+    "may": [
+        "Bisha Shanaad",
+        "Sha",
+        "Maajo",
+        "mej"
+    ],
+    "same": [
+        "la mid"
+    ],
+    "chain": [
+        "miqijas"
+    ],
+    "measuring tape": [
+        "miqijas"
+    ],
+    "table": [
+        "mis",
+        "miis"
+    ],
+    "scales": [
+        "misen"
+    ],
+    "egypt": [
+        "Masar",
+        "misr"
+    ],
+    "saw": [
+        "miʃar"
+    ],
+    "right": [
+        "midig",
+        "mɪdɪg"
+    ],
+    "soldier": [
+        "mɪlɪteri"
+    ],
+    "minaret": [
+        "mɪnarəd"
+    ],
+    "knife": [
+        "mindi",
+        "mɪndi"
+    ],
+    "importance": [
+        "mɪʕɪn"
+    ],
+    "except": [
+        "mojane"
+    ],
+    "wages": [
+        "muʃaharo"
+    ],
+    "treaty": [
+        "muʕahad"
+    ],
+    "important": [
+        "mʉhim"
+    ],
+    "lizard": [
+        "mʉləʕ"
+    ],
+    "eyeglasses": [
+        "mʉrajəd"
+    ],
+    "square": [
+        "mʉrəbəʕ"
+    ],
+    "woman": [
+        "nag",
+        "naag",
+        "haweeney",
+        "qof"
+    ],
+    "peace": [
+        "nəbəd",
+        "sulux",
+        "nabad"
+    ],
+    "clean": [
+        "safesan",
+        "nədif"
+    ],
+    "luck": [
+        "nəsib"
+    ],
+    "nairobi": [
+        "nəjrobi"
+    ],
+    "dislike": [
+        "nəʕəb"
+    ],
+    "prophet": [
+        "nebi"
+    ],
+    "carpenter": [
+        "niʧar"
+    ],
+    "man": [
+        "aadame",
+        "nin",
+        "nɪm",
+        "dad",
+        "odəj"
+    ],
+    "life": [
+        "nolol"
+    ],
+    "go back": [
+        "noqo"
+    ],
+    "return": [
+        "ku ʕeli",
+        "noqo"
+    ],
+    "lime": [
+        "nʉrəd"
+    ],
+    "downhill": [
+        "nʉsul"
+    ],
+    "call": [
+        "oʕən"
+    ],
+    "say": [
+        "dʼeh",
+        "deh-",
+        "oʕən"
+    ],
+    "agree": [
+        "ogol",
+        "ku hel",
+        "isku raʕən"
+    ],
+    "accept": [
+        "ogolow"
+    ],
+    "allow": [
+        "ogolow"
+    ],
+    "august": [
+        "ogost",
+        "Agoosto",
+        "agoosto",
+        "Bisha Sideedaad"
+    ],
+    "october": [
+        "Bisha Tobnaad",
+        "ogtobər",
+        "Oktoobar"
+    ],
+    "desert": [
+        "bataax",
+        "oməne"
+    ],
+    "run": [
+        "orod"
+    ],
+    "groups": [
+        "orur"
+    ],
+    "peace corps": [
+        "pis kor"
+    ],
+    "clan": [
+        "qabil"
+    ],
+    "tribe": [
+        "qabil"
+    ],
+    "take": [
+        "ge",
+        "iibso",
+        "qaad",
+        "qad",
+        "gado",
+        "qado",
+        "qabso",
+        "qabo"
+    ],
+    "catch": [
+        "qabo"
+    ],
+    "lift": [
+        "qad",
+        "qabo"
+    ],
+    "seize": [
+        "qabo"
+    ],
+    "take to": [
+        "qabo"
+    ],
+    "carry": [
+        "qad"
+    ],
+    "carpet": [
+        "qadifəd"
+    ],
+    "quarter": [
+        "rʉbəʕ",
+        "qal"
+    ],
+    "expensive": [
+        "qali",
+        "qalisən",
+        "u qalisən"
+    ],
+    "quartered": [
+        "qalmo"
+    ],
+    "cold": [
+        "qəbəw",
+        "ɣabo",
+        "qabow"
+    ],
+    "slaughter": [
+        "qəl"
+    ],
+    "dry up": [
+        "qələl"
+    ],
+    "pen": [
+        "qalin",
+        "qəlɪn"
+    ],
+    "pencil": [
+        "qəlɪn"
+    ],
+    "crooked": [
+        "qəloʕ"
+    ],
+    "century": [
+        "qərni"
+    ],
+    "pipe": [
+        "qəsəbəd",
+        "tuuboo"
+    ],
+    "aim": [
+        "qəsdi"
+    ],
+    "intention": [
+        "qəsdi"
+    ],
+    "tin can": [
+        "qəsʕəd"
+    ],
+    "division": [
+        "u qeybin",
+        "qəjb"
+    ],
+    "learn": [
+        "qəjba"
+    ],
+    "memorize": [
+        "qəjba"
+    ],
+    "divide": [
+        "qəjbi"
+    ],
+    "measure": [
+        "qijas"
+    ],
+    "dig": [
+        "ɣod",
+        "qod"
+    ],
+    "thorn": [
+        "qodəħ"
+    ],
+    "person": [
+        "ʕid",
+        "qof",
+        "nin",
+        "ruħ",
+        "ɣof"
+    ],
+    "cubicle": [
+        "qoləd"
+    ],
+    "line": [
+        "qoləd",
+        "səf"
+    ],
+    "write": [
+        "qor"
+    ],
+    "enlist": [
+        "qor"
+    ],
+    "enroll": [
+        "qor"
+    ],
+    "form": [
+        "qor"
+    ],
+    "shape": [
+        "qor"
+    ],
+    "trim": [
+        "qor"
+    ],
+    "laugh": [
+        "ɣosol",
+        "qosol"
+    ],
+    "laughter": [
+        "qosol"
+    ],
+    "koran": [
+        "quran"
+    ],
+    "alone": [
+        "qʉʕ ah"
+    ],
+    "eat breakfast": [
+        "qʉraʕo"
+    ],
+    "headship": [
+        "raʕisnimad"
+    ],
+    "presidency": [
+        "raʕisnimad"
+    ],
+    "trouble": [
+        "rabʃad"
+    ],
+    "actual": [
+        "rasin"
+    ],
+    "accompany": [
+        "raʕ"
+    ],
+    "go with": [
+        "raʕ"
+    ],
+    "herd": [
+        "raʕ"
+    ],
+    "men": [
+        "rəg"
+    ],
+    "ramadan": [
+        "rəmədan",
+        "Soon",
+        "ramadaan",
+        "Ramadaan"
+    ],
+    "load": [
+        "rər"
+    ],
+    "tote": [
+        "u rər"
+    ],
+    "goat": [
+        "ri’ ari",
+        "ri"
+    ],
+    "paint": [
+        "rɪnʧije",
+        "rɪʧi"
+    ],
+    "truth": [
+        "run"
+    ],
+    "refer to": [
+        "sabsən"
+    ],
+    "soap": [
+        "sabun",
+        "saabuun"
+    ],
+    "nine": [
+        "sagaal",
+        "safalki",
+        "sagal",
+        "sagàl-kí"
+    ],
+    "ninety": [
+        "sagaʃan",
+        "sagaashan"
+    ],
+    "craft": [
+        "sanʕo"
+    ],
+    "sleep": [
+        "seħ",
+        "seːħo",
+        "sehan-",
+        "seħo",
+        "saq"
+    ],
+    "midnight": [
+        "habeen badh",
+        "saq ɖeħe"
+    ],
+    "take out": [
+        "sar"
+    ],
+    "depart": [
+        "sar"
+    ],
+    "put on": [
+        "sar"
+    ],
+    "levy": [
+        "sar"
+    ],
+    "on": [
+        "sar",
+        "sarəj"
+    ],
+    "top": [
+        "sar"
+    ],
+    "on top of": [
+        "sarəj"
+    ],
+    "high": [
+        "sare"
+    ],
+    "become drunk": [
+        "saχrama"
+    ],
+    "hour": [
+        "Saacad",
+        "saacad",
+        "saʕəd"
+    ],
+    "watch": [
+        "saacad weyn",
+        "saʕəd"
+    ],
+    "cause": [
+        "səbəb"
+    ],
+    "reason": [
+        "səbəb"
+    ],
+    "bar": [
+        "səbrəd"
+    ],
+    "three": [
+        "sədəħ",
+        "saddex",
+        "saʼdeħ",
+        "sádehh-dí",
+        "sadehdi"
+    ],
+    "third": [
+        "saddexaad",
+        "sədəħad"
+    ],
+    "friend": [
+        "saaxiib",
+        "saaxiibad",
+        "səħib"
+    ],
+    "prayer": [
+        "tuki",
+        "səlad"
+    ],
+    "do": [
+        "səməj"
+    ],
+    "make": [
+        "səməj"
+    ],
+    "formation": [
+        "səməjs"
+    ],
+    "heavens": [
+        "səmo"
+    ],
+    "year": [
+        "sənəd",
+        "Sanad",
+        "sannad",
+        "sanad"
+    ],
+    "box": [
+        "sənduq"
+    ],
+    "roof": [
+        "səqəf",
+        "saqaf"
+    ],
+    "meat market": [
+        "səribəd"
+    ],
+    "change": [
+        "wəreg",
+        "sərif"
+    ],
+    "sir": [
+        "səjid"
+    ],
+    "science": [
+        "səjnɪs",
+        "cilmi",
+        "aqoon"
+    ],
+    "give": [
+        "si",
+        "siː",
+        "siin"
+    ],
+    "way": [
+        "si"
+    ],
+    "how": [
+        "si",
+        "side"
+    ],
+    "away": [
+        "si"
+    ],
+    "in order that": [
+        "si"
+    ],
+    "so that": [
+        "si"
+    ],
+    "eight": [
+        "sideddi",
+        "sided",
+        "sidèd-di",
+        "sideed",
+        "siddeed"
+    ],
+    "pair of trousers": [
+        "sirwal"
+    ],
+    "politics": [
+        "siyaasadda",
+        "sijasad"
+    ],
+    "cement": [
+        "sɪbʕ",
+        "sɪbəʕ"
+    ],
+    "cigarette": [
+        "sɪgar"
+    ],
+    "vote": [
+        "sod"
+    ],
+    "thirty": [
+        "sodon"
+    ],
+    "braid": [
+        "soh"
+    ],
+    "plait": [
+        "soh"
+    ],
+    "separate": [
+        "ka la soʕm",
+        "ka la təg"
+    ],
+    "go": [
+        "teg-",
+        "tag",
+        "soʕo",
+        "təg"
+    ],
+    "proceed": [
+        "soʕo"
+    ],
+    "walk": [
+        "talabso",
+        "soʕo"
+    ],
+    "question": [
+        "suʔal",
+        "weyddiin",
+        "su’aal"
+    ],
+    "belt": [
+        "sum-"
+    ],
+    "market": [
+        "suq"
+    ],
+    "ghee": [
+        "sʉbəg"
+    ],
+    "wait": [
+        "sʉg"
+    ],
+    "elbow": [
+        "sʉħʉl",
+        "suxul"
+    ],
+    "level": [
+        "swijəd"
+    ],
+    "shirt": [
+        "ʃaɖ"
+    ],
+    "tea": [
+        "ʃah",
+        "shaah"
+    ],
+    "yesterday": [
+        "Shalay",
+        "ʃaləj",
+        "shalay"
+    ],
+    "sieve": [
+        "ʃanɖo"
+    ],
+    "law": [
+        "ʃariʕad"
+    ],
+    "citizenry": [
+        "ʃaʕbi"
+    ],
+    "leopard": [
+        "ʃəbel"
+    ],
+    "five": [
+        "ʃən",
+        "shan",
+        "shan-ti",
+        "šanti"
+    ],
+    "work": [
+        "ʃəqə",
+        "ʃəqej",
+        "ʃəqəj",
+        "šaɣ",
+        "ku ʃəqej",
+        "ʃəqojɪn"
+    ],
+    "business": [
+        "ʃəqojɪn"
+    ],
+    "job": [
+        "ʃəqojɪn"
+    ],
+    "personal": [
+        "ʃəχsi"
+    ],
+    "title": [
+        "ʃəjχ"
+    ],
+    "tell": [
+        "ʃeg"
+    ],
+    "fry": [
+        "ʃil"
+    ],
+    "shillings": [
+        "ʃɪln",
+        "ʃɪlɪn"
+    ],
+    "assembly": [
+        "ʃɪr"
+    ],
+    "meeting": [
+        "ʃɪr"
+    ],
+    "canvas": [
+        "ʃɪraq"
+    ],
+    "police station": [
+        "ʃoki"
+    ],
+    "pour": [
+        "ʃʉb"
+    ],
+    "touch": [
+        "tabsi"
+    ],
+    "touching": [
+        "tabəʃo"
+    ],
+    "control": [
+        "u tal"
+    ],
+    "decision": [
+        "tala"
+    ],
+    "matter": [
+        "tala"
+    ],
+    "problem": [
+        "tala"
+    ],
+    "history": [
+        "tariχ",
+        "taariikh",
+        "shalay"
+    ],
+    "date": [
+        "tariχ",
+        "timir"
+    ],
+    "power": [
+        "təb"
+    ],
+    "skill": [
+        "təb"
+    ],
+    "go apart": [
+        "ka la təg"
+    ],
+    "tomato": [
+        "təmanɖo",
+        "tamaandho"
+    ],
+    "interpreter": [
+        "tərcuben"
+    ],
+    "train": [
+        "tərejn"
+    ],
+    "tank": [
+        "teneg"
+    ],
+    "commerce": [
+        "tiʧarəd"
+    ],
+    "hair": [
+        "timo",
+        "ḍogor"
+    ],
+    "compute": [
+        "tir"
+    ],
+    "count": [
+        "tir",
+        "tiri"
+    ],
+    "listing": [
+        "tirsənəd"
+    ],
+    "census": [
+        "tirsənəd"
+    ],
+    "prop": [
+        "tiri"
+    ],
+    "represent": [
+        "ka tiri"
+    ],
+    "pillar": [
+        "tir"
+    ],
+    "explain": [
+        "tɪlman",
+        "ʃaraħ"
+    ],
+    "dates": [
+        "tɪmɪr"
+    ],
+    "ten": [
+        "toganki",
+        "tobən",
+        "tòban-ki",
+        "toban"
+    ],
+    "tenth": [
+        "tobnad"
+    ],
+    "seven": [
+        "todòba-di",
+        "toddoba",
+        "todoba",
+        "tobodadi"
+    ],
+    "seventy": [
+        "toddobaatan",
+        "todobatən"
+    ],
+    "river": [
+        "webiyada",
+        "tug",
+        "tog",
+        "webi"
+    ],
+    "arise": [
+        "tos"
+    ],
+    "get up": [
+        "tos"
+    ],
+    "show": [
+        "tus"
+    ],
+    "pray": [
+        "tʉko",
+        "tʉka",
+        "tʉkənəj"
+    ],
+    "turks": [
+        "tʉrki"
+    ],
+    "flowers": [
+        "ubəħ"
+    ],
+    "pole": [
+        "udub"
+    ],
+    "hunt": [
+        "ugaɖo"
+    ],
+    "nation": [
+        "umad"
+    ],
+    "stomach": [
+        "ur"
+    ],
+    "pregnant": [
+        "urka lehi"
+    ],
+    "become pregnant": [
+        "urəjso"
+    ],
+    "assemble": [
+        "urur"
+    ],
+    "collect": [
+        "ururi"
+    ],
+    "compulsory": [
+        "ku waʧɪb"
+    ],
+    "obligatory": [
+        "ku waʧɪb"
+    ],
+    "incumbent on": [
+        "ku waʧɪb"
+    ],
+    "religious leader": [
+        "wadad"
+    ],
+    "religious man": [
+        "wadad"
+    ],
+    "fence off": [
+        "wager"
+    ],
+    "must": [
+        "wa in-"
+    ],
+    "parents": [
+        "walid",
+        "walɪd"
+    ],
+    "yard": [
+        "war"
+    ],
+    "news": [
+        "war"
+    ],
+    "report": [
+        "war"
+    ],
+    "information": [
+        "war"
+    ],
+    "path": [
+        "wadiqo",
+        "waddo",
+        "wado",
+        "rad",
+        "dau",
+        "wədo"
+    ],
+    "road": [
+        "waddo",
+        "rad",
+        "jid",
+        "dau",
+        "wədo"
+    ],
+    "street": [
+        "waddo",
+        "jid",
+        "wədo"
+    ],
+    "thing": [
+        "wah",
+        "wəħ"
+    ],
+    "nothing": [
+        "wəħba"
+    ],
+    "every": [
+        "wəl ba",
+        "walba",
+        "dʼammaːn",
+        "odan"
+    ],
+    "sibling": [
+        "wəlal"
+    ],
+    "brother": [
+        "wəlalka",
+        "walaal",
+        "walal"
+    ],
+    "sister": [
+        "huunno",
+        "walaal",
+        "wəlaʃa",
+        "walal"
+    ],
+    "hyena": [
+        "wərabe"
+    ],
+    "paper": [
+        "wərqəd",
+        "qardaas",
+        "xaashi",
+        "xaansho",
+        "warqad"
+    ],
+    "mason": [
+        "wəstad"
+    ],
+    "ask": [
+        "wəjdi",
+        "weydiin",
+        "wəjdiso"
+    ],
+    "fail": [
+        "wəjo"
+    ],
+    "yet": [
+        "weli"
+    ],
+    "big": [
+        "weyn",
+        "wejn",
+        "wen",
+        "weːn"
+    ],
+    "rhinoceros": [
+        "wiyil",
+        "wijɪl"
+    ],
+    "minister": [
+        "wizara"
+    ],
+    "dirt": [
+        "wɪsɪχ"
+    ],
+    "north": [
+        "woqoji"
+    ],
+    "ink": [
+        "χad",
+        "khad"
+    ],
+    "handwriting": [
+        "χad"
+    ],
+    "pork": [
+        "χansir"
+    ],
+    "special": [
+        "χas"
+    ],
+    "especially": [
+        "aad",
+        "χususən"
+    ],
+    "most": [
+        "aad",
+        "χususən"
+    ],
+    "error": [
+        "χələd"
+    ],
+    "mistake": [
+        "χələd"
+    ],
+    "alcohol": [
+        "χəmri"
+    ],
+    "gulf": [
+        "χori"
+    ],
+    "straits": [
+        "χori"
+    ],
+    "fruit": [
+        "χʉdrəd"
+    ],
+    "vegetables": [
+        "χʉdrəd"
+    ],
+    "surprise": [
+        "jab"
+    ],
+    "wonder": [
+        "jab"
+    ],
+    "likely": [
+        "la ka jaba"
+    ],
+    "bride price": [
+        "jarad"
+    ],
+    "crocodile": [
+        "yaxaas",
+        "jəħas"
+    ],
+    "diminish": [
+        "jərəni"
+    ],
+    "a little": [
+        "jəre",
+        "wəħoga"
+    ],
+    "somewhat": [
+        "jəre"
+    ],
+    "become small": [
+        "jərow"
+    ],
+    "drink": [
+        "ʕab-",
+        "Xab",
+        "ab",
+        "ʕab",
+        "Tan"
+    ],
+    "drinking": [
+        "ʕabis"
+    ],
+    "worship": [
+        "ʕabʉd"
+    ],
+    "practice": [
+        "ʕabʉd"
+    ],
+    "white": [
+        "caddaan",
+        "ad",
+        "ʕad"
+    ],
+    "whitened": [
+        "ʕadan"
+    ],
+    "clear": [
+        "ʕadan"
+    ],
+    "sign": [
+        "ʕalaməd"
+    ],
+    "token": [
+        "ʕalaməd"
+    ],
+    "coronation": [
+        "ʕalemosar"
+    ],
+    "capital": [
+        "magaalo",
+        "caasimad",
+        "ʕasiməd"
+    ],
+    "help": [
+        "ʕawi"
+    ],
+    "wound": [
+        "nabar",
+        "ʕawr"
+    ],
+    "enemies": [
+        "ʕədow"
+    ],
+    "leaf": [
+        "caleen",
+        "garo",
+        "ʕəlem",
+        "aleːn-",
+        "Xalen"
+    ],
+    "mango": [
+        "ʕəmbe"
+    ],
+    "arab": [
+        "Af-Carabi",
+        "ʕərbed"
+    ],
+    "gazelle": [
+        "ʕəwl",
+        "der"
+    ],
+    "grass": [
+        "ʕəws",
+        "doːg",
+        "gedo"
+    ],
+    "mats": [
+        "ʕəwsəs"
+    ],
+    "manner": [
+        "ʕəjn"
+    ],
+    "scandal": [
+        "ʕeb"
+    ],
+    "bad taste": [
+        "ʕeb"
+    ],
+    "shame": [
+        "ʕeb"
+    ],
+    "repeat": [
+        "ʕelʕeli"
+    ],
+    "protect": [
+        "a ʕeli",
+        "ka ʕeli"
+    ],
+    "replace": [
+        "ku ʕeli"
+    ],
+    "restore": [
+        "ku ʕeli"
+    ],
+    "keep away from": [
+        "a ʕeli"
+    ],
+    "prevent": [
+        "a ʕeli"
+    ],
+    "relations": [
+        "ʕilaqadi"
+    ],
+    "play": [
+        "ʕayar",
+        "ʕijar"
+    ],
+    "knowledge": [
+        "ʕɪlma"
+    ],
+    "army": [
+        "ʕol",
+        "askar"
+    ],
+    "sickness": [
+        "ʕʉdʉr"
+    ],
+    "eat": [
+        "ʕʉn",
+        "ʕun"
+    ],
+    "eating": [
+        "ʕʉnis"
+    ],
+    "food": [
+        "ʕʉnto",
+        "sor"
+    ],
+    "new": [
+        "ʕusub",
+        "ʕʉsʉb",
+        "cusub",
+        "Xusub"
+    ],
+    "south africa": [
+        "Koonfur Afrika"
+    ],
+    "turkey": [
+        "Turki",
+        "Turkki"
+    ],
+    "awdal": [
+        "Awdal"
+    ],
+    "uetersen": [
+        "Uetersen"
+    ],
+    "hawiye": [
+        "Hawiye"
+    ],
+    "beledweyne": [
+        "Beledweyne"
+    ],
+    "atlantic ocean": [
+        "Badweynta Atlaantik",
+        "Badweeynta Atlaantik"
+    ],
+    "indian ocean": [
+        "Badweynta Hindiya"
+    ],
+    "shabeellaha dhexe": [
+        "Shabeellaha Dhexe"
+    ],
+    "oscar gutierrez": [
+        "Rey mysterio"
+    ],
+    "darod": [
+        "Daarood"
+    ],
+    "red sea": [
+        "Gacanka Cadmeed",
+        "Bada Cas",
+        "Badda cas"
+    ],
+    "christianity": [
+        "masiixiyad",
+        "Masiixiyad"
+    ],
+    "bay": [
+        "Baay"
+    ],
+    "new testament": [
+        "Injeel",
+        "Axdiga Cusub"
+    ],
+    "togdheer": [
+        "Togdheer"
+    ],
+    "eritrea": [
+        "Elitareeya",
+        "Eratareya",
+        "Eretereeya"
+    ],
+    "william e. simon": [
+        "William E. Simon"
+    ],
+    "bbc": [
+        "BBC"
+    ],
+    "galguduud": [
+        "Galguduud"
+    ],
+    "bari": [
+        "Bari"
+    ],
+    "allah": [
+        "Allaah"
+    ],
+    "slovakia": [
+        "Slovakia"
+    ],
+    "canada": [
+        "Kanada",
+        "Canada"
+    ],
+    "irir samaale": [
+        "Irir Samaale"
+    ],
+    "abdiqasim salad hassan": [
+        "Cabdiqaasim Salaad Xassan"
+    ],
+    "nur hassan hussein": [
+        "Nuur Xasan Xuseen"
+    ],
+    "the hague": [
+        "Den Haag"
+    ],
+    "shebelle river": [
+        "Wabiga Shabeelle"
+    ],
+    "banaadir": [
+        "Banaadir"
+    ],
+    "haji farah ali omar": [
+        "Xaaji Faarax Cali Cumar"
+    ],
+    "frankfurt": [
+        "Frankfurt"
+    ],
+    "las anod": [
+        "Laascaanood"
+    ],
+    "yemen": [
+        "Yaman",
+        "Yamen",
+        "Yemen"
+    ],
+    "baidoa": [
+        "Baydhabo"
+    ],
+    "democratic republic of the congo": [
+        "Saaʼiir"
+    ],
+    "berlin": [
+        "Baarliin",
+        "Berlin"
+    ],
+    "sweden": [
+        "Sweden",
+        "Iswiidhan",
+        "Iswidhan"
+    ],
+    "george w. bush": [
+        "George W. Bush"
+    ],
+    "helsinki": [
+        "Helsinki"
+    ],
+    "abdullahi issa": [
+        "Cabdullaahi Ciise"
+    ],
+    "hargeisa": [
+        "Hargeysa"
+    ],
+    "ogaden": [
+        "Ogaden"
+    ],
+    "case of the ex": [
+        "Case of the Ex"
+    ],
+    "uganda": [
+        "Ugaanda",
+        "Ugaandha"
+    ],
+    "somali youth league": [
+        "SYL"
+    ],
+    "addis ababa": [
+        "Addis Abeba"
+    ],
+    "asia": [
+        "Aasiya"
+    ],
+    "jubbada hoose": [
+        "Jubbada Hoose"
+    ],
+    "bluetooth": [
+        "Bluetooth"
+    ],
+    "saaxil": [
+        "Saaxil"
+    ],
+    "sanaag": [
+        "Sanaag"
+    ],
+    "nugaal": [
+        "Nugaal"
+    ],
+    "gaalkacyo": [
+        "Gaalkacyo"
+    ],
+    "people’s republic of china": [
+        "Shiinaha"
+    ],
+    "north america": [
+        "Ameerikada waqooyi"
+    ],
+    "shabeellaha hoose": [
+        "Shabeellaha Hoose"
+    ],
+    "puntland": [
+        "Buntlaand",
+        "Puntland"
+    ],
+    "internet": [
+        "Internet"
+    ],
+    "shahadah": [
+        "Shahaadah"
+    ],
+    "reer nuur": [
+        "Reer nuur"
+    ],
+    "netherlands": [
+        "Nederland",
+        "Netherlands"
+    ],
+    "jowhar": [
+        "Jowhar"
+    ],
+    "universal declaration of human rights": [
+        "BAAQA CAALAMIGA EE XUQ WQDA AADANAHA"
+    ],
+    "hiiraan": [
+        "Hiiraan"
+    ],
+    "economics": [
+        "Dhaqaale",
+        "dhaqaale"
+    ],
+    "pacific ocean": [
+        "Badweeynta Baasifik"
+    ],
+    "qansaxle": [
+        "Qansaxle"
+    ],
+    "jubbada dhexe": [
+        "Jubbada Dhexe"
+    ],
+    "south america": [
+        "Ameerikada koonfureed"
+    ],
+    "zambia": [
+        "Saambiya"
+    ],
+    "jijeele": [
+        "Jijeele"
+    ],
+    "mošovce": [
+        "Mošovce"
+    ],
+    "leelkase": [
+        "Leelkase"
+    ],
+    "judaism": [
+        "Yuhuuda",
+        "yuhuuda"
+    ],
+    "jamaame": [
+        "Jamaame"
+    ],
+    "ibn taymiyyah": [
+        "Imaam Mujtahid Sheykhul-Islaam"
+    ],
+    "rwanda": [
+        "Ruwanda"
+    ],
+    "copenhagen": [
+        "Kobanhaygan"
+    ],
+    "siad barre": [
+        "Maxamed Siyaad Barre"
+    ],
+    "burundi": [
+        "Burundi"
+    ],
+    "internet protocol": [
+        "Internet protocol"
+    ],
+    "sool": [
+        "Sool"
+    ],
+    "mozambique": [
+        "Musaanbiiq",
+        "Musambiig"
+    ],
+    "submission": [
+        "Submission"
+    ],
+    "gcompris": [
+        "GCompris"
+    ],
+    "world xv": [
+        "World XV"
+    ],
+    "kismayo": [
+        "Kismaayo"
+    ],
+    "dahir riyale kahin": [
+        "Daahir Rayaale Kaahin"
+    ],
+    "jesus": [
+        "Ciise"
+    ],
+    "burco": [
+        "Burco"
+    ],
+    "sudan": [
+        "Suudaan"
+    ],
+    "november": [
+        "Bisha Kow iyo Tobnaad",
+        "nofeembar",
+        "Nofeembar"
+    ],
+    "ceerigaabo": [
+        "Ceerigaabo"
+    ],
+    "john cena": [
+        "John cena"
+    ],
+    "gedo": [
+        "Gedo"
+    ],
+    "ibrahim hassan addou": [
+        "Ibraahim Xasan Caddoow"
+    ],
+    "ali shido abdi": [
+        "Cali Shido Cabdi"
+    ],
+    "boorama": [
+        "Boorame"
+    ],
+    "djibouti": [
+        "Jabuuti"
+    ],
+    "daud abdulle hirsi": [
+        "Daauud Cabdulle Xirsi"
+    ],
+    "bakool": [
+        "Bakool"
+    ],
+    "malta": [
+        "Malta",
+        "Maalda"
+    ],
+    "merca": [
+        "Marka"
+    ],
+    "gsm": [
+        "GSM"
+    ],
+    "isaaq": [
+        "Isaaq"
+    ],
+    "kurów": [
+        "Kurów"
+    ],
+    "abdullahi ahmed addou": [
+        "Cabdullaahi Axmed Caddoow"
+    ],
+    "mohammed abdullah hassan": [
+        "Sayid Maxamed Cabdule Xasan"
+    ],
+    "abdirashid ali shermarke": [
+        "Cabdirashiid Cali Sharmaʼarke"
+    ],
+    "tanzania": [
+        "Tansaaniya"
+    ],
+    "mohamed farrah aidid": [
+        "Maxamed Faarax Caydiid"
+    ],
+    "końskowola": [
+        "Końskowola"
+    ],
+    "oslo": [
+        "Oslo"
+    ],
+    "mengistu haile mariam": [
+        "Mengistu Haile Mariam"
+    ],
+    "oceania": [
+        "Ooshiyaaniya"
+    ],
+    "mudug": [
+        "Mudug"
+    ],
+    "bardera": [
+        "Baardheere"
+    ],
+    "list of presidents of somalia": [
+        "Madaxweyneyaashii Soomaaliya"
+    ],
+    "syria": [
+        "Suuriya"
+    ],
+    "amsterdam": [
+        "Amistardam",
+        "Amsterdam"
+    ],
+    "somali national movement": [
+        "SNM"
+    ],
+    "ali mahdi muhammad": [
+        "Ali Mahdi Muhammad"
+    ],
+    "zeila": [
+        "Saylac"
+    ],
+    "paris": [
+        "Baariis",
+        "Paris"
+    ],
+    "libya": [
+        "Liibiya",
+        "Libiya",
+        "Libya"
+    ],
+    "arabsiyo": [
+        "Arabsiyo"
+    ],
+    "afgooye": [
+        "Afgooye"
+    ],
+    "damascus": [
+        "Dimishiq"
+    ],
+    "rahanweyn": [
+        "Digil iyo Mirifle"
+    ],
+    "western bari": [
+        "Galbeedka Bari"
+    ],
+    "hobyo": [
+        "Hobyo"
+    ],
+    "russia": [
+        "Ruush"
+    ],
+    "afdhere jama": [
+        "Afdhere Jama"
+    ],
+    "september": [
+        "Sebteembar",
+        "sebteembar",
+        "Bisha Sagaalaad"
+    ],
+    "meles zenawi": [
+        "Meles Zenawi"
+    ],
+    "norway": [
+        "Norwey",
+        "Noorweey"
+    ],
+    "english language": [
+        "Ingiriis"
+    ],
+    "garoowe": [
+        "Garoowe"
+    ],
+    "true jesus church": [
+        "Mida Rumeed Kaniisada Ciise"
+    ],
+    "prime minister of somalia": [
+        "Raʼiisul wasaarayaashii Soomaaliya"
+    ],
+    "europe": [
+        "Yurub"
+    ],
+    "galinsoor": [
+        "Galinsoor"
+    ],
+    "berbera": [
+        "Berbera"
+    ],
+    "dilla": [
+        "Dila"
+    ],
+    "iraq": [
+        "Ciraaq"
+    ],
+    "world wide web": [
+        "World Wide Web"
+    ],
+    "aden abdullah osman daar": [
+        "Aadan Cabdulle Cusmaan"
+    ],
+    "sri lanka": [
+        "Siri Laanka",
+        "Sirilaanka"
+    ],
+    "abdi bashiir indhobuur": [
+        "Cabdi Bashiir Indhobuur"
+    ],
+    "nancy": [
+        "Nancy"
+    ],
+    "chili davis": [
+        "Chili Davis"
+    ],
+    "somaliland": [
+        "Soomaaliland",
+        "Somaliland"
+    ],
+    "abdullahi yusuf ahmed": [
+        "Cabdullaahi Yuusuf Axmed"
+    ],
+    "antarctica": [
+        "Antiarktis"
+    ],
+    "woqooyi galbeed": [
+        "Woqooyi Galbeed"
+    ],
+    "malawi": [
+        "Malaawi"
+    ],
+    "breinigerberg": [
+        "Breinigerberg"
+    ],
+    "ayaan hirsi ali": [
+        "Ayaan Hirsi Ali"
+    ],
+    "cabdulle gorod": [
+        "Cabdulle Gorod"
+    ],
+    "finland": [
+        "Finland"
+    ],
+    "lake victoria": [
+        "Harta Fiktooriya"
+    ],
+    "amoud university": [
+        "Jaamacadda Camuud"
+    ],
+    "baklava": [
+        "baklawah"
+    ],
+    "georgian": [
+        "joorijiyaan",
+        "Joorijiyaan"
+    ],
+    "muharram": [
+        "Seko",
+        "Muxaram",
+        "Dago",
+        "Sako"
+    ],
+    "jumada al-awwal": [
+        "Jamaad-alawal",
+        "Rajal Dhexe",
+        "Ban Dambe"
+    ],
+    "jumada al-thani": [
+        "Rajal Hore",
+        "Jamaad-asaanii",
+        "Ban Hore",
+        "Jamaad-ataanii"
+    ],
+    "sha’aban": [
+        "Shacbaan",
+        "Waabberiis",
+        "Gasayar",
+        "Soondheere"
+    ],
+    "shawwal": [
+        "Soonfur",
+        "Shawaal"
+    ],
+    "dhu al-qi’dah": [
+        "Dul-qacda",
+        "Sidataal"
+    ],
+    "mercury": [
+        "Mercury"
+    ],
+    "venus": [
+        "Venus"
+    ],
+    "jupiter": [
+        "Cirjeex",
+        "Jupiter"
+    ],
+    "uranus": [
+        "Uranus"
+    ],
+    "haumea": [
+        "Haumea"
+    ],
+    "eris": [
+        "Eris"
+    ],
+    "milky way": [
+        "Marin Shimbireed"
+    ],
+    "black hole": [
+        "god madaw"
+    ],
+    "north pole": [
+        "Woqooyi pole"
+    ],
+    "caucasus": [
+        "Qafqaas"
+    ],
+    "arabian sea": [
+        "Bada Carbeed"
+    ],
+    "caspian sea": [
+        "Bada Qaswiin"
+    ],
+    "dead sea": [
+        "Bada Dhimatay"
+    ],
+    "mediterranean sea": [
+        "Bada Dhexe"
+    ],
+    "persian gulf": [
+        "Gacanka Faarsiga"
+    ],
+    "john the baptist": [
+        "Nabi Yaxye"
+    ],
+    "astronomy": [
+        "cilmiga xiddigiska",
+        "xidigis"
+    ],
+    "chemistry": [
+        "kimistari"
+    ],
+    "geography": [
+        "juquraafi"
+    ],
+    "university": [
+        "jaamacad"
+    ],
+    "first world war": [
+        "Dagaalkii kowaad ee adduunka",
+        "Dagaalkii koowaad"
+    ],
+    "world war ⅰ": [
+        "Dagaalkii kowaad ee adduunka"
+    ],
+    "the little prince": [
+        "Wiil yar oo Amiir ah"
+    ],
+    "african union": [
+        "Midowga Afrika"
+    ],
+    "au": [
+        "Midowga Afrika"
+    ],
+    "eu": [
+        "Midowga Yurub"
+    ],
+    "international court of justice": [
+        "Maxkamad Caalami"
+    ],
+    "red cross": [
+        "Adduunka ee Bisha Cas"
+    ],
+    "un": [
+        "Qaramada Midoobay",
+        "Jimciyada Qaramada Midoobay"
+    ],
+    "united nations organization": [
+        "Jimciyada Qaramada Midoobay"
+    ],
+    "uno": [
+        "Jimciyada Qaramada Midoobay"
+    ],
+    "unicef": [
+        "Santuuqa Caruurta ee Qaramada Midoobay"
+    ],
+    "united nations children’s fund": [
+        "Santuuqa Caruurta ee Qaramada Midoobay"
+    ],
+    "gospel of matthew": [
+        "Matayos"
+    ],
+    "gospel of mark": [
+        "Markos"
+    ],
+    "acts of the apostles": [
+        "Falimaha Rasuullada"
+    ],
+    "first epistle to the corinthians": [
+        "Korintos Kowaad"
+    ],
+    "second epistle to the corinthians": [
+        "Korintos Labaad"
+    ],
+    "epistle to the philippians": [
+        "Filiboy"
+    ],
+    "second epistle to timothy": [
+        "Timoteyos Labaad"
+    ],
+    "epistle to titus": [
+        "Tiitos"
+    ],
+    "second epistle of john": [
+        "Yooxanaa Labaad"
+    ],
+    "third epistle of john": [
+        "Yooxanaa Saddexaad"
+    ],
+    "epistle of jude": [
+        "Yuudas"
+    ],
+    "book of revelation": [
+        "Muujintii Ciise Masiix"
+    ],
+    "eighth": [
+        "siddeedaad"
+    ],
+    "zimbabwe": [
+        "Simbaabwe"
+    ],
+    "british indian ocean territory": [
+        "British Indian Ocean Territory"
+    ],
+    "malaysia": [
+        "Malaysia",
+        "Malaysiya"
+    ],
+    "latvia": [
+        "Latfiya"
+    ],
+    "lebanon": [
+        "Lubnaan"
+    ],
+    "eastern africa": [
+        "Afrikada Bari"
+    ],
+    "palestinian territories": [
+        "Falastiin Daanka galbeed iyo Qasa"
+    ],
+    "new zealand": [
+        "Neyuusilaand"
+    ],
+    "anguilla": [
+        "Anguilla"
+    ],
+    "andorra": [
+        "Andora",
+        "Andorra"
+    ],
+    "st. pierre & miquelon": [
+        "Saint Pierre and Miquelon"
+    ],
+    "congo (drc)": [
+        "Jamhuuriyadda Dimuquraadiga Kongo"
+    ],
+    "congo - kinshasa": [
+        "Jamhuuriyadda Dimuquraadiga Kongo"
+    ],
+    "tajikistan": [
+        "Tajikistan"
+    ],
+    "kazakhstan": [
+        "Kasaakhistaan"
+    ],
+    "cambodia": [
+        "Kamboodiya"
+    ],
+    "uk": [
+        "United Kingdom"
+    ],
+    "united kingdom": [
+        "United Kingdom"
+    ],
+    "bahamas": [
+        "Bahaamas"
+    ],
+    "jamaica": [
+        "Jameyka"
+    ],
+    "spain": [
+        "Isbeyn"
+    ],
+    "botswana": [
+        "Botuswaana"
+    ],
+    "bahrain": [
+        "Baxreyn"
+    ],
+    "armenia": [
+        "Armania",
+        "Armeeniya"
+    ],
+    "costa rica": [
+        "Kosta Riika"
+    ],
+    "angola": [
+        "Angoola"
+    ],
+    "seychelles": [
+        "Sishelis"
+    ],
+    "thailand": [
+        "Taylaand"
+    ],
+    "bermuda": [
+        "Bermuuda"
+    ],
+    "benin": [
+        "Biniin"
+    ],
+    "bolivia": [
+        "Boliifiya"
+    ],
+    "ecuador": [
+        "Ikuwadoor"
+    ],
+    "st. vincent & grenadines": [
+        "Saint Vincent and the Grenadines"
+    ],
+    "puerto rico": [
+        "Puerto Rico"
+    ],
+    "switzerland": [
+        "Swiiserlaand",
+        "Iswiizerlaan"
+    ],
+    "macedonia": [
+        "Makadooniya"
+    ],
+    "macedonia (fyrom)": [
+        "Makadooniya"
+    ],
+    "togo": [
+        "Togo",
+        "Toogo"
+    ],
+    "china": [
+        "ʧəjna",
+        "Shiinaha"
+    ],
+    "mali": [
+        "Maali"
+    ],
+    "israel": [
+        "Israaʼiil"
+    ],
+    "tokelau": [
+        "Tokelau"
+    ],
+    "brunei": [
+        "Buruneeya"
+    ],
+    "austria": [
+        "Awsteriya"
+    ],
+    "cuba": [
+        "Kuuba"
+    ],
+    "azerbaijan": [
+        "Azerbajaan"
+    ],
+    "colombia": [
+        "Kolombiya"
+    ],
+    "mongolia": [
+        "Mongooliya"
+    ],
+    "st. lucia": [
+        "Saint Lucia"
+    ],
+    "oman": [
+        "Cumaan"
+    ],
+    "vietnam": [
+        "Fiyetnaam"
+    ],
+    "chile": [
+        "Jili"
+    ],
+    "swaziland": [
+        "Iswaasilaand"
+    ],
+    "san marino": [
+        "San Marino"
+    ],
+    "iran": [
+        "Iiraan"
+    ],
+    "comoros": [
+        "Komooros"
+    ],
+    "mexico": [
+        "Meksiko"
+    ],
+    "cape verde": [
+        "Cape Verde Islands",
+        "Kab Ferde"
+    ],
+    "vatican city": [
+        "Faatikaan"
+    ],
+    "fiji": [
+        "Fiji",
+        "Fiiji"
+    ],
+    "guam": [
+        "Guam"
+    ],
+    "bulgaria": [
+        "Bulgaariya"
+    ],
+    "gambia": [
+        "Gambiya"
+    ],
+    "australia": [
+        "Awstaraaliya",
+        "Australia"
+    ],
+    "bangladesh": [
+        "Bangaaladheesh"
+    ],
+    "burkina faso": [
+        "Burkiina Faaso"
+    ],
+    "east timor": [
+        "Timorka bari"
+    ],
+    "timor-leste": [
+        "Timorka bari"
+    ],
+    "moldova": [
+        "Moldofa",
+        "Moldova",
+        "Mūldāfiya"
+    ],
+    "indonesia": [
+        "Indoneesiya"
+    ],
+    "equatorial guinea": [
+        "Equatorial Guinea"
+    ],
+    "haiti": [
+        "Hayti"
+    ],
+    "georgia": [
+        "Joorjiya",
+        "Saqartaweelo"
+    ],
+    "northern mariana islands": [
+        "Northern Mariana Islands"
+    ],
+    "morocco": [
+        "Marooko"
+    ],
+    "qatar": [
+        "Qadar"
+    ],
+    "sierra leone": [
+        "Siraaliyoon"
+    ],
+    "wallis & futuna": [
+        "Wallis and Futuna"
+    ],
+    "bhutan": [
+        "Bhutan"
+    ],
+    "suriname": [
+        "Suriname"
+    ],
+    "argentina": [
+        "Arjantiin"
+    ],
+    "poland": [
+        "Booland"
+    ],
+    "belgium": [
+        "Jarmal",
+        "Biljam",
+        "Beljiyam"
+    ],
+    "aruba": [
+        "Aruba"
+    ],
+    "french guiana": [
+        "French Guiana"
+    ],
+    "niger": [
+        "Nayjer"
+    ],
+    "brazil": [
+        "Braasiil"
+    ],
+    "ghana": [
+        "Gaana"
+    ],
+    "eastern asia": [
+        "Aasiyada Bari"
+    ],
+    "air": [
+        "hawo"
+    ],
+    "angel": [
+        "malaa’ig"
+    ],
+    "ant": [
+        "quraansho",
+        "qudhaanjo"
+    ],
+    "arrow": [
+        "fallaar"
+    ],
+    "ash": [
+        "dambas"
+    ],
+    "ashes": [
+        "dambas",
+        "dʼambas"
+    ],
+    "bear": [
+        "oorso"
+    ],
+    "beard": [
+        "gar"
+    ],
+    "beer": [
+        "biir"
+    ],
+    "blood": [
+        "Tig",
+        "dhiig",
+        "dʼiːg"
+    ],
+    "blue": [
+        "buluug",
+        "buluuki",
+        "baluug"
+    ],
+    "bone": [
+        "laf"
+    ],
+    "bread": [
+        "rooti",
+        "kimis"
+    ],
+    "bridge": [
+        "kaabad"
+    ],
+    "brown": [
+        "boodhe",
+        "ciid"
+    ],
+    "bull": [
+        "haramcas"
+    ],
+    "cheek": [
+        "dhaban"
+    ],
+    "cheese": [
+        "jiss",
+        "farmaajo",
+        "jiis"
+    ],
+    "cherry": [
+        "midho"
+    ],
+    "chin": [
+        "gar"
+    ],
+    "coffee": [
+        "bun",
+        "qahwe"
+    ],
+    "copper": [
+        "naxaas",
+        "maar"
+    ],
+    "cow": [
+        "sac"
+    ],
+    "death": [
+        "dhimasho"
+    ],
+    "ass": [
+        "dameer"
+    ],
+    "drop": [
+        "tifiq",
+        "dhibic"
+    ],
+    "duck": [
+        "bolobolo"
+    ],
+    "eagle": [
+        "gorgor"
+    ],
+    "egg": [
+        "ukun",
+        "ʔukun",
+        "ugax"
+    ],
+    "enemy": [
+        "cadaw"
+    ],
+    "fire": [
+        "dab"
+    ],
+    "fish": [
+        "kaluun",
+        "kalun",
+        "kalluːn"
+    ],
+    "flour": [
+        "daqiiq",
+        "bur"
+    ],
+    "flower": [
+        "xay",
+        "fiid",
+        "ubax"
+    ],
+    "wood": [
+        "juq",
+        "kayn",
+        "hawd"
+    ],
+    "gold": [
+        "dahab"
+    ],
+    "guest": [
+        "marti"
+    ],
+    "heart": [
+        "wadne",
+        "wadno",
+        "qalbi"
+    ],
+    "hen": [
+        "digaagad"
+    ],
+    "honey": [
+        "malab"
+    ],
+    "horse": [
+        "faras"
+    ],
+    "human being": [
+        "dad",
+        "aadame",
+        "ɣof"
+    ],
+    "hunger": [
+        "gaajo"
+    ],
+    "ice": [
+        "baraf"
+    ],
+    "island": [
+        "jasiirad"
+    ],
+    "key": [
+        "fure"
+    ],
+    "kidney": [
+        "kali"
+    ],
+    "kitchen": [
+        "jiko"
+    ],
+    "lamb": [
+        "hilib ido"
+    ],
+    "letter": [
+        "xaraf",
+        "dhambaal"
+    ],
+    "lip": [
+        "faruur",
+        "dibin"
+    ],
+    "louse": [
+        "injir",
+        "ʔinǯir",
+        "inj~ir"
+    ],
+    "minute": [
+        "daqiiqad",
+        "Daqiiqad"
+    ],
+    "ape": [
+        "daayeer"
+    ],
+    "music": [
+        "muusiik"
+    ],
+    "nature": [
+        "dabeecad"
+    ],
+    "needle": [
+        "irbad"
+    ],
+    "neighbor": [
+        "deris",
+        "jaar"
+    ],
+    "neighbour": [
+        "deris",
+        "jaar"
+    ],
+    "nose": [
+        "san"
+    ],
+    "number": [
+        "tiro"
+    ],
+    "oil": [
+        "saliid",
+        "betrool"
+    ],
+    "olive": [
+        "saytuun"
+    ],
+    "onion": [
+        "basal"
+    ],
+    "owl": [
+        "guumays",
+        "guumees"
+    ],
+    "ox": [
+        "dibi"
+    ],
+    "page": [
+        "bog"
+    ],
+    "pain": [
+        "xanuun",
+        "damqasho"
+    ],
+    "pea": [
+        "digir"
+    ],
+    "peach": [
+        "farsuug"
+    ],
+    "pear": [
+        "midho"
+    ],
+    "pepper": [
+        "basbaas"
+    ],
+    "petroleum": [
+        "betrool"
+    ],
+    "pig": [
+        "doofaar"
+    ],
+    "dove": [
+        "qoolleey"
+    ],
+    "pigeon": [
+        "qoolleey"
+    ],
+    "planet": [
+        "meere"
+    ],
+    "poison": [
+        "waabay",
+        "sun"
+    ],
+    "potato": [
+        "bataato",
+        "badhadho"
+    ],
+    "rock": [
+        "ruxid",
+        "daʼgaħ",
+        "ḍagah",
+        "dhadhaab"
+    ],
+    "rose": [
+        "ubax"
+    ],
+    "salt": [
+        "cusbo",
+        "milix"
+    ],
+    "season": [
+        "afarta xilli",
+        "xilli"
+    ],
+    "ship": [
+        "markab"
+    ],
+    "silk": [
+        "xariir"
+    ],
+    "silver": [
+        "fiddo",
+        "maar"
+    ],
+    "sky": [
+        "cir",
+        "ɦir"
+    ],
+    "spoon": [
+        "malqacad"
+    ],
+    "springtime": [
+        "guʼ",
+        "gu'",
+        "gu’"
+    ],
+    "star": [
+        "ħiddig",
+        "Xidig",
+        "xidig",
+        "xiddig"
+    ],
+    "steel": [
+        "bir"
+    ],
+    "storm": [
+        "duufan"
+    ],
+    "sugar": [
+        "sonkor"
+    ],
+    "summer": [
+        "xaggaa"
+    ],
+    "tiger": [
+        "shabeel"
+    ],
+    "tobacco": [
+        "tubaako",
+        "buuri"
+    ],
+    "tooth": [
+        "ʔilig",
+        "ilik",
+        "ilig",
+        "ilko"
+    ],
+    "tower": [
+        "kuud"
+    ],
+    "vinegar": [
+        "khal"
+    ],
+    "voice": [
+        "cod"
+    ],
+    "war": [
+        "dəgal",
+        "xarbi",
+        "dagal",
+        "dagaal"
+    ],
+    "we": [
+        "enu",
+        "anu",
+        "inaga",
+        "innagu",
+        "anaga",
+        "ainu",
+        "ʔinʼnaga",
+        "annagu"
+    ],
+    "week": [
+        "usbuuc",
+        "toddobaad",
+        "Toddobaad",
+        "todobaad"
+    ],
+    "wheat": [
+        "sareen",
+        "qamadi"
+    ],
+    "wine": [
+        "khamri",
+        "fiino",
+        "waayn"
+    ],
+    "wing": [
+        "baalal"
+    ],
+    "winter": [
+        "jiilaal"
+    ],
+    "wolf": [
+        "halyey",
+        "yey",
+        "uubato"
+    ],
+    "worm": [
+        "gooryaan",
+        "dixiri"
+    ],
+    "yellow": [
+        "huruud",
+        "jaalle"
+    ],
+    "young": [
+        "dhallinyar"
+    ],
+    "two": [
+        "labadi",
+        "lába-di",
+        "labba",
+        "laba",
+        "kale"
+    ],
+    "makemake": [
+        "Makemake"
+    ],
+    "south pole": [
+        "Koonfur pole"
+    ],
+    "assamese": [
+        "Asaamiis"
+    ],
+    "bihari": [
+        "Bixaari"
+    ],
+    "czech": [
+        "Jeeg"
+    ],
+    "swiss high german": [
+        "Jarmal (Iswiiserlaand)"
+    ],
+    "british english": [
+        "Ingiriisi (Boqortooyada Midowday)"
+    ],
+    "u.s. english": [
+        "Ingiriisi (Maraykan)"
+    ],
+    "latin american spanish": [
+        "Isbaanishka Laatiin Ameerika"
+    ],
+    "iberian spanish": [
+        "Isbaanish (Isbayn)"
+    ],
+    "filipino": [
+        "Tagalog"
+    ],
+    "swiss french": [
+        "Faransiis (Iswiiserlaand)"
+    ],
+    "western frisian": [
+        "Firiisiyan Galbeed"
+    ],
+    "irish": [
+        "Ayrish"
+    ],
+    "galician": [
+        "Galiisiyaan"
+    ],
+    "guarani": [
+        "Guraani"
+    ],
+    "gujarati": [
+        "Gujaraati"
+    ],
+    "interlingua": [
+        "Interlinguwa"
+    ],
+    "interlingue": [
+        "Interlingue"
+    ],
+    "khmer": [
+        "Kamboodhian"
+    ],
+    "lingala": [
+        "Lingala"
+    ],
+    "lao": [
+        "Laothian"
+    ],
+    "norwegian nynorsk": [
+        "Nowrwejiyan (naynoroski)"
+    ],
+    "occitan": [
+        "Okitaan"
+    ],
+    "oriya": [
+        "Oriya"
+    ],
+    "pushto": [
+        "Bashtuu"
+    ],
+    "pashto": [
+        "Bashtuu"
+    ],
+    "brazilian portuguese": [
+        "Boortaqiiska Baraasiil"
+    ],
+    "iberian portuguese": [
+        "Boortaqiis (Boortuqaal)"
+    ],
+    "sanskrit": [
+        "Sanskrit"
+    ],
+    "serbo-croatian": [
+        "Serbiyaan"
+    ],
+    "sinhala": [
+        "Sinhaleys"
+    ],
+    "slovenian": [
+        "islofeeniyaan",
+        "Islofeeniyaan"
+    ],
+    "southern sotho": [
+        "Sesooto"
+    ],
+    "sundanese": [
+        "Suudaaniis"
+    ],
+    "thai": [
+        "taaylandays",
+        "Taaylandays"
+    ],
+    "klingon": [
+        "Kiligoon"
+    ],
+    "twi": [
+        "Tiwiyan"
+    ],
+    "unknown or invalid language": [
+        "Af aan la aqoon ama aan sax ahayn"
+    ],
+    "xhosa": [
+        "Hoosta"
+    ],
+    "zulu": [
+        "Zuulu"
+    ],
+    "somali language": [
+        "Af-Soomaali"
+    ],
+    "argument": [
+        "asarar"
+    ],
+    "east": [
+        "bari",
+        "bəri"
+    ],
+    "hundred": [
+        "bqol",
+        "boqol",
+        "boɣolki"
+    ],
+    "malaria": [
+        "dumu",
+        "malaariyo"
+    ],
+    "intermediate": [
+        "ɖeħe"
+    ],
+    "seated": [
+        "fəɖi"
+    ],
+    "skin": [
+        "hərəg",
+        "ǯidʼ",
+        "harag",
+        "jiT",
+        "maqaar"
+    ],
+    "dusk": [
+        "məqrɪb"
+    ],
+    "offer": [
+        "sisən"
+    ],
+    "shax": [
+        "Shax"
+    ],
+    "black sea": [
+        "Bada Madaw"
+    ],
+    "white sea": [
+        "Bada Cad"
+    ],
+    "magool": [
+        "Xaliimo Khaliif Cumar Magool"
+    ],
+    "wiki": [
+        "WikiWiki"
+    ],
+    "greenland": [
+        "Greenland"
+    ],
+    "peru": [
+        "Peru"
+    ],
+    "micronesia": [
+        "Micronesia"
+    ],
+    "venezuela": [
+        "Fenisuweela"
+    ],
+    "dominica": [
+        "Domeenika"
+    ],
+    "philippines": [
+        "Filibiin"
+    ],
+    "kiribati": [
+        "Kiribati"
+    ],
+    "grenada": [
+        "Giriinaada"
+    ],
+    "ireland": [
+        "Ayrlaand"
+    ],
+    "guyana": [
+        "Guyana"
+    ],
+    "unknown region": [
+        "Far aan la aqoon amase aan saxnayn"
+    ],
+    "cameroon": [
+        "Kaameruun"
+    ],
+    "slovene": [
+        "islofeeniyaan"
+    ],
+    "rabi’ al-awwal": [
+        "Mowliid",
+        "Mawliid",
+        "Rabiic-alawal"
+    ],
+    "rabi’ al-thani": [
+        "Rabiic-asaanii",
+        "Rabiic-ataanii",
+        "Maalmaddoone"
+    ],
+    "rajab": [
+        "Sabbuux",
+        "Awcismaan",
+        "Rajal Dambe",
+        "Rajab"
+    ],
+    "equator": [
+        "Dhulbare"
+    ],
+    "safar": [
+        "Safar",
+        "Miira"
+    ],
+    "dhu al-hijjah": [
+        "Arrafo",
+        "Dul-xija",
+        "Xaj"
+    ],
+    "moon": [
+        "dayyaħ",
+        "dayaħ",
+        "Dayax"
+    ],
+    "mars": [
+        "Mariikh",
+        "Mars"
+    ],
+    "ceres": [
+        "Ceres"
+    ],
+    "saturn": [
+        "Raage",
+        "Saturn"
+    ],
+    "neptune": [
+        "Neptune"
+    ],
+    "pluto": [
+        "Pluto"
+    ],
+    "second world war": [
+        "Dagaalkii labaad ee adduunka"
+    ],
+    "world war ⅱ": [
+        "Dagaalkii labaad ee adduunka"
+    ],
+    "cold war": [
+        "Dagaalkii qaboobaa"
+    ],
+    "arabian nights": [
+        "Kun Habeen Iyo Habeen"
+    ],
+    "one thousand and one nights": [
+        "Kun Habeen Iyo Habeen"
+    ],
+    "red crescent": [
+        "Laanqeyrta Cas",
+        "Laanqayrta Cas"
+    ],
+    "unesco": [
+        "Hay’adda Qaramada Midoobay u qaabilsan arrimaha waxbarashada"
+    ],
+    "united nations educational, scientific and cultural organization": [
+        "Hay’adda Qaramada Midoobay u qaabilsan arrimaha waxbarashada"
+    ],
+    "soccer world cup": [
+        "Koobka kubada cagta Aduunka"
+    ],
+    "football world cup": [
+        "Koobka kubada cagta Aduunka"
+    ],
+    "gospel of luke": [
+        "Luukos"
+    ],
+    "gospel of john": [
+        "Yooxanaa"
+    ],
+    "epistle to the romans": [
+        "Rooma"
+    ],
+    "epistle to the galatians": [
+        "Galatiya"
+    ],
+    "epistle to the ephesians": [
+        "Efesos"
+    ],
+    "epistle to the colossians": [
+        "Kolosay"
+    ],
+    "first epistle to the thessalonians": [
+        "Tesaloniika Kowaad"
+    ],
+    "second epistle to the thessalonians": [
+        "Tesalonika Labaad"
+    ],
+    "first epistle to timothy": [
+        "Timoteyos Kowaad"
+    ],
+    "epistle to philemon": [
+        "Filemon"
+    ],
+    "epistle to the hebrews": [
+        "Cibraaniyada"
+    ],
+    "epistle of james": [
+        "Yacquub"
+    ],
+    "first epistle of peter": [
+        "Butros Kowaad"
+    ],
+    "second epistle of peter": [
+        "Butros Labaad"
+    ],
+    "first epistle of john": [
+        "Yooxanaa Kowaad"
+    ],
+    "brook": [
+        "tug"
+    ],
+    "stream": [
+        "tug"
+    ],
+    "smoke": [
+        "qiːq",
+        "ɣiɣ",
+        "qiiq"
+    ],
+    "burn": [
+        "gub"
+    ],
+    "husband": [
+        "nin"
+    ],
+    "wife": [
+        "nag"
+    ],
+    "neck": [
+        "luqun"
+    ],
+    "shoulder": [
+        "garab"
+    ],
+    "claw": [
+        "ʕiddi"
+    ],
+    "talon": [
+        "ʕiddi"
+    ],
+    "breast": [
+        "lab",
+        "naːso",
+        "nas",
+        "naso"
+    ],
+    "breasts": [
+        "naːso"
+    ],
+    "liver": [
+        "beer",
+        "ber",
+        "beːr"
+    ],
+    "spit": [
+        "tuf"
+    ],
+    "vomit": [
+        "matag-",
+        "hunkaɦ"
+    ],
+    "bite": [
+        "qaniːn"
+    ],
+    "dead": [
+        "dʼimo"
+    ],
+    "mighty": [
+        "hog",
+        "hogwen"
+    ],
+    "powerful": [
+        "hog",
+        "hogwen"
+    ],
+    "strong": [
+        "hog",
+        "hogwen"
+    ],
+    "weak": [
+        "wedsan"
+    ],
+    "fat": [
+        "baroːr"
+    ],
+    "grease": [
+        "baroːr"
+    ],
+    "clothing": [
+        "dar"
+    ],
+    "garment": [
+        "dar"
+    ],
+    "hoe": [
+        "yombo",
+        "yambo"
+    ],
+    "seed": [
+        "šinni"
+    ],
+    "root": [
+        "hadig",
+        "ħidid"
+    ],
+    "bark": [
+        "ǯ̌irrid"
+    ],
+    "drag": [
+        "ǯid"
+    ],
+    "pull": [
+        "ǯid"
+    ],
+    "squeeze": [
+        "tuːǯi"
+    ],
+    "wring": [
+        "tuːǯi"
+    ],
+    "throw": [
+        "tur"
+    ],
+    "swim": [
+        "daʼbaːlo"
+    ],
+    "dance": [
+        "ʕayar"
+    ],
+    "down": [
+        "hosta"
+    ],
+    "up": [
+        "duša"
+    ],
+    "sit": [
+        "fadi",
+        "fadʼiːso"
+    ],
+    "large": [
+        "weyn",
+        "wen",
+        "weːn"
+    ],
+    "thin": [
+        "duban",
+        "dʼuːʼban"
+    ],
+    "empty": [
+        "madan"
+    ],
+    "persons": [
+        "dug"
+    ],
+    "smell": [
+        "ur"
+    ],
+    "sweet": [
+        "maʕan"
+    ],
+    "bitter": [
+        "dauan"
+    ],
+    "hear": [
+        "maqal"
+    ],
+    "hard": [
+        "adag"
+    ],
+    "heavy": [
+        "ulus"
+    ],
+    "damp": [
+        "qoʼyan",
+        "qoyan"
+    ],
+    "wet": [
+        "qoʼyan",
+        "qoyan"
+    ],
+    "dry": [
+        "ɣalaǯi",
+        "engegen",
+        "qaraħ"
+    ],
+    "hot": [
+        "kul",
+        "kulul"
+    ],
+    "dirty": [
+        "uksagle"
+    ],
+    "soiled": [
+        "uksagle"
+    ],
+    "cogitate": [
+        "umale"
+    ],
+    "reflect": [
+        "umale"
+    ],
+    "think": [
+        "mod",
+        "fikir",
+        "umale"
+    ],
+    "what": [
+        "maʼħay",
+        "maha",
+        "ya"
+    ],
+    "spear": [
+        "waran"
+    ],
+    "angry": [
+        "adesan"
+    ],
+    "belly": [
+        "ʕaloːl"
+    ],
+    "breath": [
+        "nef"
+    ],
+    "pelt": [
+        "san"
+    ],
+    "hungry": [
+        "gayesan"
+    ],
+    "lie": [
+        "ǯifso"
+    ],
+    "stick": [
+        "ul-"
+    ],
+    "him": [
+        "isága"
+    ],
+    "her": [
+        "-ed",
+        "iyáda"
+    ],
+    "us": [
+        "Maraykanka",
+        "ina",
+        "na"
+    ],
+    "y’all": [
+        "idin"
+    ],
+    "them": [
+        "iyago"
+    ],
+    "my": [
+        "-ai"
+    ],
+    "your": [
+        "-in",
+        "-a"
+    ],
+    "his": [
+        "-is"
+    ],
+    "our": [
+        "-aya",
+        "-en"
+    ],
+    "their": [
+        "-od"
+    ],
+    "this": [
+        "kah",
+        "kaː",
+        "tan"
+    ],
+    "these": [
+        "kuan"
+    ],
+    "there": [
+        "halkas"
+    ],
+    "that": [
+        "ka",
+        "ta",
+        "tas",
+        "kas"
+    ],
+    "those": [
+        "kuas"
+    ],
+    "both": [
+        "labadi",
+        "kale"
+    ],
+    "learning": [
+        "təʕlin"
+    ],
+    "education": [
+        "təʕlin"
+    ],
+    "why": [
+        "wajo"
+    ],
+    "a few": [
+        "wəħoga"
+    ],
+    "some": [
+        "wəħoga"
+    ],
+    "saudi arabia": [
+        "Sacuudi Carabiya"
+    ],
+    "new caledonia": [
+        "New Caledonia"
+    ],
+    "u.s. virgin islands": [
+        "U.S. Virgin Islands"
+    ],
+    "turks & caicos islands": [
+        "Turks and Caicos Islands"
+    ],
+    "madagascar": [
+        "Madagaskar"
+    ],
+    "belarus": [
+        "Belarus"
+    ],
+    "gibraltar": [
+        "Gibraltar"
+    ],
+    "myanmar": [
+        "Miyanmar"
+    ],
+    "myanmar (burma)": [
+        "Myanmar",
+        "Miyanmar"
+    ],
+    "lesotho": [
+        "Losooto"
+    ],
+    "marshall islands": [
+        "Marshall Islands"
+    ],
+    "bosnia": [
+        "Bosniya Hersigoviina"
+    ],
+    "bosnia & herzegovina": [
+        "Bosniya Hersigoviina"
+    ],
+    "honduras": [
+        "Honduras"
+    ],
+    "united states": [
+        "Qaramada Midoobey ee Maraykanka",
+        "Maraykanka"
+    ],
+    "north korea": [
+        "Kuuriyada Waqooyi"
+    ],
+    "guatemala": [
+        "Guwaatamaala"
+    ],
+    "el salvador": [
+        "El Salvador"
+    ],
+    "ukraine": [
+        "Ukrayn",
+        "Ukrain"
+    ],
+    "iceland": [
+        "Island",
+        "Iislaand"
+    ],
+    "estonia": [
+        "Estooniya"
+    ],
+    "nauru": [
+        "Nauru",
+        "Nawru"
+    ],
+    "solomon islands": [
+        "Solomon Islands"
+    ],
+    "dominican republic": [
+        "Jamhuuriyadda Domeenika"
+    ],
+    "mayotte": [
+        "Mayotte"
+    ],
+    "afghanistan": [
+        "Afgaanistaan"
+    ],
+    "singapore": [
+        "Singabuur",
+        "Singaboor"
+    ],
+    "taiwan": [
+        "Taywaan"
+    ],
+    "liberia": [
+        "Laybeeriya"
+    ],
+    "kuwait": [
+        "Kuwayt",
+        "Kuweyt"
+    ],
+    "panama": [
+        "Panama"
+    ],
+    "american samoa": [
+        "Samowa Ameerika"
+    ],
+    "tunisia": [
+        "Tuniisiya"
+    ],
+    "namibia": [
+        "Namiibiya"
+    ],
+    "pakistan": [
+        "Bakistaan"
+    ],
+    "united arab emirates": [
+        "Imaaraatka Carabata",
+        "Imaaraadka Carabta ee Midoobay"
+    ],
+    "belize": [
+        "Belize"
+    ],
+    "tonga": [
+        "Tonga"
+    ],
+    "nicaragua": [
+        "Nikaraaguwa"
+    ],
+    "mauritius": [
+        "Murishiyoos"
+    ],
+    "jordan": [
+        "Urdun"
+    ],
+    "liechtenstein": [
+        "Liechtenstein"
+    ],
+    "guinea-bissau": [
+        "Gini-Bisaaw"
+    ],
+    "guinea": [
+        "Gini"
+    ],
+    "romania": [
+        "Rumaaniya"
+    ],
+    "montserrat": [
+        "Montserrat"
+    ],
+    "laos": [
+        "Laos"
+    ],
+    "czechia": [
+        "Jamhuuriyadda Jek"
+    ],
+    "czech republic": [
+        "Jamhuuriyadda Jek"
+    ],
+    "barbados": [
+        "Baarbadoos"
+    ],
+    "french polynesia": [
+        "French Polynesia"
+    ],
+    "south sudan": [
+        "Koonfur Suudaan"
+    ],
+    "st. helena": [
+        "Saint Helena"
+    ],
+    "são tomé & príncipe": [
+        "São Tomé and Príncipe"
+    ],
+    "croatia": [
+        "Korweeshiya"
+    ],
+    "uruguay": [
+        "Uruguwaay",
+        "Uruguay"
+    ],
+    "paraguay": [
+        "Paraguay"
+    ],
+    "nigeria": [
+        "Nayjeeriya"
+    ],
+    "hungary": [
+        "Hangeri"
+    ],
+    "kyrgyzstan": [
+        "Kirgistaan"
+    ],
+    "portugal": [
+        "Bortuqaal"
+    ],
+    "vanuatu": [
+        "Vanuatu"
+    ],
+    "cayman islands": [
+        "Cayman Islands"
+    ],
+    "greece": [
+        "Giriig"
+    ],
+    "palau": [
+        "Palau"
+    ],
+    "cyprus": [
+        "Qubrus"
+    ],
+    "st. kitts & nevis": [
+        "Saint Kitts and Nevis"
+    ],
+    "samoa": [
+        "Samoa"
+    ],
+    "albania": [
+        "Albania",
+        "Albaaniya"
+    ],
+    "cook islands": [
+        "Jaziiradda Cook"
+    ],
+    "south korea": [
+        "Kuuriyada Koonfureed"
+    ],
+    "trinidad & tobago": [
+        "Trinidad and Tobago"
+    ],
+    "côte d’ivoire": [
+        "Ivory coast"
+    ],
+    "ivory coast": [
+        "Ivory coast"
+    ],
+    "luxembourg": [
+        "Luksemboorg"
+    ],
+    "niue": [
+        "Niue"
+    ],
+    "maldives": [
+        "Maaldiqeen"
+    ],
+    "norfolk island": [
+        "Norfolk Island"
+    ],
+    "falkland islands": [
+        "Jaziiradaha Fooklaan"
+    ],
+    "falkland islands (islas malvinas)": [
+        "Jaziiradaha Fooklaan"
+    ],
+    "chad": [
+        "Jaad"
+    ],
+    "antigua & barbuda": [
+        "Antigua iyo Barbuda"
+    ],
+    "boat": [
+        "doon"
+    ],
+    "create": [
+        "abur"
+    ],
+    "fourth": [
+        "afrad"
+    ],
+    "argue": [
+        "la dod"
+    ],
+    "require": [
+        "don"
+    ],
+    "oil drum": [
+        "fosto"
+    ],
+    "enforce": [
+        "fulin"
+    ],
+    "station": [
+        "gerəʃ"
+    ],
+    "local government": [
+        "lokəl gəbərmən"
+    ],
+    "mecca": [
+        "məka"
+    ],
+    "believe": [
+        "mod"
+    ],
+    "nail": [
+        "mʉsmar"
+    ],
+    "find out": [
+        "ogo"
+    ],
+    "move out": [
+        "qəħ"
+    ],
+    "go away": [
+        "is təg"
+    ],
+    "custom": [
+        "ʕad"
+    ],
+    "congo - brazzaville": [
+        "Kongo"
+    ],
+    "congo (republic)": [
+        "Kongo"
+    ],
+    "galdogob": [
+        "Galdogob"
+    ],
+    "nepal": [
+        "Nebaal"
+    ],
+    "gabon": [
+        "Gaaboon"
+    ],
+    "martinique": [
+        "Martinique"
+    ],
+    "british virgin islands": [
+        "British Virgin Islands"
+    ],
+    "senegal": [
+        "Senigaal",
+        "Senegaal",
+        "Sinigaal"
+    ],
+    "central african republic": [
+        "Jamhuuriyadda Bartamaha Afrika",
+        "Jamhuuriyadda Afrikada Dhexe"
+    ],
+    "réunion": [
+        "Réunion"
+    ],
+    "monaco": [
+        "Moonako"
+    ],
+    "pitcairn islands": [
+        "Pitcairn"
+    ],
+    "turkmenistan": [
+        "Turkmenistan"
+    ],
+    "eastern europe": [
+        "Yurubta Bari"
+    ],
+    "tuvalu": [
+        "Tuvalu"
+    ],
+    "mauritania": [
+        "Muritaaniya"
+    ],
+    "slovenia": [
+        "Isloveeniya",
+        "Slovenia"
+    ],
+    "uzbekistan": [
+        "Uusbakistaan"
+    ],
+    "guadeloupe": [
+        "Guadeloupe"
+    ],
+    "papua new guinea": [
+        "Papua New Guinea"
+    ],
+    "arab republic of egypt": [
+        "Jamhuuriyadda Masar ee Carabta"
+    ],
+    "argentine republic": [
+        "Jamhuuriyadda Arjantiina"
+    ],
+    "civil war": [
+        "dagaal sokeeye"
+    ],
+    "canberra": [
+        "Kanbera"
+    ],
+    "lao people's democratic republic": [
+        "shacabka Jamhuuriyadda dimuqaraadiga Laos"
+    ],
+    "federative republic of brazil": [
+        "Jamhuuriyadda fadaraalka ah ee Barasiil"
+    ],
+    "hashemite kingdom of jordan": [
+        "Boqortooyada Haashimit ee Urdun"
+    ],
+    "main page": [
+        "bogga hore"
+    ],
+    "islamic republic of afghanistan": [
+        "Jamuuriyadda islaamiga Afqaanistan"
+    ],
+    "islamic republic of mauritania": [
+        "Jamhuuriyadda Islaamiga ee Mauritania"
+    ],
+    "rock candy": [
+        "sonkornabaad"
+    ],
+    "rock sugar": [
+        "sonkornabaad"
+    ],
+    "co-operative republic of guyana": [
+        "Jamhuuriyadda islashaqeenta Guyana"
+    ],
+    "kingdom of bhutan": [
+        "Boqortooyada Butaan"
+    ],
+    "kingdom of bahrain": [
+        "Boqortooyada Baxrayn"
+    ],
+    "ladder": [
+        "salaan"
+    ],
+    "encyclopedia": [
+        "qaamuus"
+    ],
+    "republic of albania": [
+        "Jamhuuriyadda Albania"
+    ],
+    "republic of benin": [
+        "Jamhuuriyadda Benin"
+    ],
+    "republic of angola": [
+        "Jamhuuriyada Angola"
+    ],
+    "republic of bulgaria": [
+        "Jamhuuriyadda Bulgaria"
+    ],
+    "republic of equatorial guinea": [
+        "Jamhuuriyadda Ikweetiga Guinea"
+    ],
+    "sardinia": [
+        "Sardiiniya"
+    ],
+    "shoah": [
+        "Xasuuq"
+    ],
+    "hashoah": [
+        "Xasuuq"
+    ],
+    "sicily": [
+        "Sasiiliya"
+    ],
+    "great socialist people's libyan arab jamahiriya": [
+        "Shacabka hantiwadaaga ween Carabta Libiya Jamahiriya"
+    ],
+    "united kingdom of great britain and northern ireland": [
+        "Midowga boqortooyada Britan iyo woqooyiga Ireland"
+    ],
+    "fowl": [
+        "shimbir"
+    ],
+    "o'clock": [
+        "sagaal"
+    ],
+    "fifty": [
+        "kontan"
+    ],
+    "abdullah": [
+        "Cabdille"
+    ],
+    "abraham": [
+        "Ibraahiim"
+    ],
+    "accra": [
+        "Akara"
+    ],
+    "ali": [
+        "Cali"
+    ],
+    "euphrates": [
+        "Furaat"
+    ],
+    "faroe islands": [
+        "Jasiiradaha Feroe"
+    ],
+    "gulf of aden": [
+        "Gacanka Cadmeed"
+    ],
+    "horn of africa": [
+        "Geeska Afrika"
+    ],
+    "ishmael": [
+        "Ismaaciil"
+    ],
+    "istanbul": [
+        "Istanbuul"
+    ],
+    "jerusalem": [
+        "Qudus"
+    ],
+    "joseph": [
+        "Yuusuf"
+    ],
+    "mahmud": [
+        "Maxamuud"
+    ],
+    "muhammad": [
+        "Muxammad",
+        "Muxamed",
+        "Maxamad",
+        "Maxamed",
+        "Muxamad"
+    ],
+    "new year": [
+        "ciida sanadka cusub"
+    ],
+    "republic of turkey": [
+        "Jamhuuriyada Turki"
+    ],
+    "tripoli": [
+        "Triboli"
+    ],
+    "agriculture": [
+        "beeraha"
+    ],
+    "airport": [
+        "gego diyaarad"
+    ],
+    "apartheid": [
+        "midab takoor"
+    ],
+    "apricot": [
+        "safiican"
+    ],
+    "auditorium": [
+        "dhismo weyn oo"
+    ],
+    "avocado": [
+        "canbaruudda"
+    ],
+    "baby": [
+        "nuuno"
+    ],
+    "bathroom": [
+        "musqushu",
+        "musqul"
+    ],
+    "bean": [
+        "digir"
+    ],
+    "beige": [
+        "midab beej"
+    ],
+    "bellows": [
+        "goosimo"
+    ],
+    "bottle": [
+        "qarshad",
+        "qarsho",
+        "quraaradda carruurta lagu caanasiiyo"
+    ],
+    "brain": [
+        "maskax"
+    ],
+    "broom": [
+        "xaaqin",
+        "minfiiq"
+    ],
+    "bubble": [
+        "xumbo"
+    ],
+    "cabbage": [
+        "sallar"
+    ],
+    "cabinet": [
+        "letlole"
+    ],
+    "cancer": [
+        "kansar"
+    ],
+    "capital city": [
+        "magaalomadax",
+        "caasimad"
+    ],
+    "cashew": [
+        "mahabibo"
+    ],
+    "chicken": [
+        "digaag"
+    ],
+    "chicken pox": [
+        "busbus"
+    ],
+    "chimpanzee": [
+        "korow"
+    ],
+    "computer": [
+        "kumbuyuutar"
+    ],
+    "cork": [
+        "guf"
+    ],
+    "corpse": [
+        "miyid",
+        "rakh",
+        "bakhti"
+    ],
+    "cucumber": [
+        "qajaar"
+    ],
+    "dandruff": [
+        "toxob"
+    ],
+    "dolphin": [
+        "hoombarada"
+    ],
+    "doomed": [
+        "dhegjar"
+    ],
+    "drum": [
+        "durbaan"
+    ],
+    "durian": [
+        "canuuni"
+    ],
+    "enzyme": [
+        "ensiim"
+    ],
+    "eyelash": [
+        "baalasha"
+    ],
+    "fajr": [
+        "salaada subax"
+    ],
+    "fig": [
+        "tiin"
+    ],
+    "flag": [
+        "calanka",
+        "calan"
+    ],
+    "fog": [
+        "ciiryaamo",
+        "ceeryaan"
+    ],
+    "football": [
+        "kubada cagta"
+    ],
+    "funnel": [
+        "masaf"
+    ],
+    "good morning": [
+        "subax-wanaagsan"
+    ],
+    "grape": [
+        "canab"
+    ],
+    "gray": [
+        "bey"
+    ],
+    "high five": [
+        "ku dac",
+        "ku dhac"
+    ],
+    "hopeful": [
+        "rajo"
+    ],
+    "humidity": [
+        "dhado"
+    ],
+    "injera": [
+        "canjeelo"
+    ],
+    "kettle": [
+        "kirliga"
+    ],
+    "khat": [
+        "qaad",
+        "jaad"
+    ],
+    "lemon": [
+        "liindhanaan",
+        "liin"
+    ],
+    "map": [
+        "Khariidad"
+    ],
+    "maternal uncle": [
+        "abti"
+    ],
+    "melon": [
+        "batikh"
+    ],
+    "ministry": [
+        "wasaarad"
+    ],
+    "moustache": [
+        "shaarib",
+        "shaarbo",
+        "gar"
+    ],
+    "nineteenth": [
+        "sagaal iyo tobnaadna"
+    ],
+    "nut": [
+        "miro"
+    ],
+    "ocean": [
+        "badweyn"
+    ],
+    "octopus": [
+        "farammugo"
+    ],
+    "optics": [
+        "araga"
+    ],
+    "pancreas": [
+        "ganac"
+    ],
+    "past participle": [
+        "shomantoro"
+    ],
+    "paternal aunt": [
+        "eedo"
+    ],
+    "photosynthesis": [
+        "habka samayska cuntada"
+    ],
+    "pink": [
+        "guruud"
+    ],
+    "pirate": [
+        "burcad badeed"
+    ],
+    "plant": [
+        "dhir"
+    ],
+    "professor": [
+        "barfasoor"
+    ],
+    "purple": [
+        "carwaajiis"
+    ],
+    "queen": [
+        "boqorad"
+    ],
+    "rectangle": [
+        "laydi"
+    ],
+    "regarding": [
+        "arrinta ku saabsan",
+        "la xiriidha"
+    ],
+    "scissors": [
+        "maqas"
+    ],
+    "skeleton": [
+        "qalfoof"
+    ],
+    "skull": [
+        "lafmadax",
+        "laf"
+    ],
+    "sledgehammer": [
+        "hadhso"
+    ],
+    "sloth": [
+        "caajisnimo"
+    ],
+    "soup": [
+        "maraq"
+    ],
+    "spike": [
+        "kororka"
+    ],
+    "strawberry": [
+        "miroyaryar oo macaan"
+    ],
+    "surreptitiously": [
+        "sir"
+    ],
+    "sword": [
+        "seef"
+    ],
+    "thank you": [
+        "mahadsanid"
+    ],
+    "thigh": [
+        "cajar",
+        "bawdo"
+    ],
+    "thought": [
+        "fikrad"
+    ],
+    "thus": [
+        "saas darteed",
+        "sidaa",
+        "sidaan",
+        "sidaas darteed"
+    ],
+    "to err is human": [
+        "qof waliba wuu gefaa"
+    ],
+    "toilet": [
+        "beytalmay",
+        "musqul",
+        "suuli"
+    ],
+    "translator": [
+        "turjume"
+    ],
+    "triangle": [
+        "saddax-xagal"
+    ],
+    "vegetable": [
+        "khudaarta"
+    ],
+    "verb": [
+        "fal"
+    ],
+    "welcome": [
+        "soo dhowow"
+    ],
+    "wheel": [
+        "shaag"
+    ],
+    "ph": [
+        "pH"
+    ],
+    "original": [
+        "asal"
+    ],
+    "biology": [
+        "bayoloji"
+    ],
+    "uncle": [
+        "abti"
+    ],
+    "extremely": [
+        "aad"
+    ],
+    "highly": [
+        "aad"
+    ],
+    "christian name": [
+        "magacaaga"
+    ],
+    "first name": [
+        "magacaaga"
+    ],
+    "forename": [
+        "magacaaga"
+    ],
+    "given name": [
+        "magacaaga"
+    ],
+    "toothbrush": [
+        "buraashka-ilkaha"
+    ],
+    "pearl necklace": [
+        "kuul"
+    ],
+    "team": [
+        "kooxda"
+    ],
+    "forbidden": [
+        "mamnuuc"
+    ],
+    "prohibited": [
+        "mamnuuc"
+    ],
+    "library": [
+        "maktabad"
+    ],
+    "course": [
+        "koorso"
+    ],
+    "itch": [
+        "cuncun"
+    ],
+    "thermometer": [
+        "heerkulbeeg"
+    ],
+    "bathrobe": [
+        "jakada-musqusha"
+    ],
+    "singing": [
+        "hees"
+    ],
+    "plate": [
+        "sixni",
+        "saxan"
+    ],
+    "ticket": [
+        "tikid"
+    ],
+    "liter": [
+        "litir"
+    ],
+    "litre": [
+        "litir"
+    ],
+    "medicine cabinet": [
+        "sanduuqa"
+    ],
+    "macaroni": [
+        "makarooni"
+    ],
+    "marmalade": [
+        "malmalaado"
+    ],
+    "dress": [
+        "kurdad"
+    ],
+    "frying pan": [
+        "birtaawo"
+    ],
+    "pan": [
+        "birtaawo"
+    ],
+    "skillet": [
+        "birtaawo"
+    ],
+    "barrack": [
+        "baarako"
+    ],
+    "looking-glass": [
+        "muraayad"
+    ],
+    "wireless": [
+        "raadiyo"
+    ],
+    "nurse": [
+        "kalkaaliye"
+    ],
+    "content": [
+        "tusmo"
+    ],
+    "contents": [
+        "tusmo"
+    ],
+    "ring": [
+        "giraanta"
+    ],
+    "date of birth": [
+        "waqtiga dhalashada"
+    ],
+    "department store": [
+        "suparmarket"
+    ],
+    "wæter": [
+        "biyo",
+        "waraabin"
+    ],
+    "mother tongue": [
+        "luqadda hooyo"
+    ],
+    "native language": [
+        "luqadda hooyo"
+    ],
+    "addis abeba": [
+        "Addis Abeba"
+    ],
+    "catalonia": [
+        "Katalooniya"
+    ],
+    "commonwealth": [
+        "Dalalka Kommonwels"
+    ],
+    "commonwealth of nations": [
+        "Dalalka Kommonwels"
+    ],
+    "ddt": [
+        "DDT",
+        "dichlorodiphenyltrichloroethane"
+    ],
+    "middle east": [
+        "Bariga Dhexe"
+    ],
+    "nanjing": [
+        "Nanjing"
+    ],
+    "world war i": [
+        "Dagaalkii koowaad"
+    ],
+    "great war": [
+        "Dagaalkii koowaad"
+    ],
+    "wwi": [
+        "Dagaalkii koowaad"
+    ],
+    "aeroplane": [
+        "diyaarad"
+    ],
+    "balcony": [
+        "balkoono"
+    ],
+    "slipup": [
+        "dhibaato"
+    ],
+    "dichlorodiphenyltrichloroethane": [
+        "DDT"
+    ],
+    "and so forth": [
+        "iwm",
+        "iyo waxii lamid ah"
+    ],
+    "and so on": [
+        "iwm",
+        "iyo waxii lamid ah"
+    ],
+    "etc.": [
+        "iwm",
+        "iyo waxii lamid ah"
+    ],
+    "et cetera": [
+        "iwm",
+        "iyo waxii lamid ah"
+    ],
+    "fusil": [
+        "buntukh"
+    ],
+    "hedgehog": [
+        "xidig-dhul"
+    ],
+    "for instance": [
+        "tusaale"
+    ],
+    "tripe": [
+        "calooleey"
+    ],
+    "epilepsy": [
+        "Qallal"
+    ],
+    "exercise-book": [
+        "daftar"
+    ],
+    "cap": [
+        "iibso",
+        "gado"
+    ],
+    "get": [
+        "iibso",
+        "gado"
+    ],
+    "purchase": [
+        "iibso",
+        "gado"
+    ],
+    "coff": [
+        "iibso",
+        "gado"
+    ],
+    "arachno": [
+        "caaro"
+    ],
+    "falchion": [
+        "seef"
+    ],
+    "chimpanze": [
+        "korow"
+    ],
+    "sina": [
+        "Shiinaha"
+    ],
+    "sino-": [
+        "Shiinaha"
+    ],
+    "chronograph": [
+        "saacad weyn"
+    ],
+    "timepiece": [
+        "saacad weyn"
+    ],
+    "timer": [
+        "saacad weyn"
+    ],
+    "lung": [
+        "sambab"
+    ],
+    "springtide": [
+        "guʼ",
+        "gu’"
+    ],
+    "pupil": [
+        "bir"
+    ],
+    "apple of the eye": [
+        "bir"
+    ],
+    "khartoum": [
+        "Khartuum"
+    ],
+    "stockholm": [
+        "Stockholm"
+    ],
+    "yugoslavia": [
+        "Boosniya Heersigoviina",
+        "Yaguslaafiya"
+    ],
+    "aardvark": [
+        "saddexsuulley"
+    ],
+    "aard-vark": [
+        "saddexsuulley"
+    ],
+    "ant bear": [
+        "saddexsuulley"
+    ],
+    "anteater": [
+        "saddexsuulley"
+    ],
+    "ant-bear": [
+        "saddexsuulley"
+    ],
+    "antbear": [
+        "saddexsuulley"
+    ],
+    "earth pig": [
+        "saddexsuulley"
+    ],
+    "african anteater": [
+        "saddexsuulley"
+    ],
+    "honeybee": [
+        "shinni"
+    ],
+    "honey-bee": [
+        "shinni"
+    ],
+    "automobile": [
+        "fatuurad",
+        "baabuur",
+        "gaari"
+    ],
+    "motor car": [
+        "fatuurad",
+        "baabuur",
+        "gaari"
+    ],
+    "basketball": [
+        "kubadda koleyga"
+    ],
+    "mustache": [
+        "shaarib",
+        "gar"
+    ],
+    "mumps": [
+        "qaamo-qashiir"
+    ],
+    "screwdriver": [
+        "kiyaawe"
+    ],
+    "wrench": [
+        "kiyaawe"
+    ],
+    "decibel": [
+        "dhesibel"
+    ],
+    "democracy": [
+        "dimoqraadi"
+    ],
+    "dominoes": [
+        "dumnad"
+    ],
+    "embassy": [
+        "safaarad"
+    ],
+    "experiment": [
+        "tijaabo"
+    ],
+    "femur": [
+        "bowdo"
+    ],
+    "hamburger": [
+        "hambeegar"
+    ],
+    "hypotenuse": [
+        "shakaal"
+    ],
+    "microscope": [
+        "sheybaar"
+    ],
+    "dish": [
+        "saxan"
+    ],
+    "rat": [
+        "dooli"
+    ],
+    "keyboard": [
+        "alwaaxa-furayaasha"
+    ],
+    "translation": [
+        "turjumaad"
+    ],
+    "conversion": [
+        "turjumaad"
+    ],
+    "interpretation": [
+        "turjumaad"
+    ],
+    "rendering": [
+        "turjumaad"
+    ],
+    "version": [
+        "turjumaad"
+    ],
+    "belly button": [
+        "xundhur",
+        "xuddun"
+    ],
+    "navel": [
+        "xundhur",
+        "xuddun"
+    ],
+    "umbilicus": [
+        "xundhur",
+        "xuddun"
+    ],
+    "vagina": [
+        "siil"
+    ],
+    "volcano": [
+        "fulkaano"
+    ],
+    "abyssinia": [
+        "Abessinia"
+    ],
+    "beijing": [
+        "Beijing"
+    ],
+    "peking": [
+        "Beijing"
+    ],
+    "the sun": [
+        "Cadceed"
+    ],
+    "scotland": [
+        "Skotland"
+    ],
+    "bus station": [
+        "busteejo"
+    ],
+    "bus terminal": [
+        "busteejo"
+    ],
+    "diamond": [
+        "luul"
+    ],
+    "ayatollah": [
+        "Ayatullah"
+    ],
+    "ache": [
+        "xanuun",
+        "damqasho"
+    ],
+    "mal": [
+        "xanuun",
+        "damqasho"
+    ],
+    "eighteen": [
+        "siddeed iyo toban"
+    ],
+    "physician": [
+        "takhtar"
+    ],
+    "ever": [
+        "weligeed",
+        "weligeedba",
+        "markasta"
+    ],
+    "evermore": [
+        "weligeedba",
+        "markasta"
+    ],
+    "gorilla": [
+        "goriila"
+    ],
+    "gram": [
+        "garaam"
+    ],
+    "gramme": [
+        "garaam"
+    ],
+    "score": [
+        "labaatan"
+    ],
+    "twelve": [
+        "laba iyo toban"
+    ],
+    "nineteen": [
+        "sagaal iyo toban"
+    ],
+    "grandfather": [
+        "awoowe"
+    ],
+    "daylight": [
+        "maalin"
+    ],
+    "jasmin": [
+        "yaasmiin"
+    ],
+    "jasmine": [
+        "yaasmiin"
+    ],
+    "amber": [
+        "jaalle"
+    ],
+    "earthquake": [
+        "dhulgariir"
+    ],
+    "quake": [
+        "dhulgariir"
+    ],
+    "temblor": [
+        "dhulgariir"
+    ],
+    "glass": [
+        "muraayad"
+    ],
+    "inventor": [
+        "mala-awaal"
+    ],
+    "iridium": [
+        "iridiyaam"
+    ],
+    "calendar": [
+        "kalandar",
+        "Habeentiris"
+    ],
+    "calcium": [
+        "kaalshiyaam"
+    ],
+    "rooftop": [
+        "saqaf"
+    ],
+    "chandler": [
+        "dukaanle"
+    ],
+    "huckster": [
+        "dukaanle"
+    ],
+    "merchant": [
+        "dukaanle"
+    ],
+    "manganese": [
+        "manganiis"
+    ],
+    "male": [
+        "nin"
+    ],
+    "mussulman": [
+        "muslim"
+    ],
+    "moslem": [
+        "muslim"
+    ],
+    "salah": [
+        "salaad"
+    ],
+    "firmament": [
+        "cir"
+    ],
+    "hate": [
+        "nac"
+    ],
+    "never": [
+        "weligeed"
+    ],
+    "nevermore": [
+        "weligeed"
+    ],
+    "nicotine": [
+        "niikotiin"
+    ],
+    "rhino": [
+        "wiyil"
+    ],
+    "sniff": [
+        "ur"
+    ],
+    "eleven": [
+        "kow iyo toban"
+    ],
+    "toe": [
+        "far"
+    ],
+    "ale": [
+        "biir"
+    ],
+    "beach": [
+        "qoori"
+    ],
+    "armpit": [
+        "kilkisha"
+    ],
+    "ceiling": [
+        "saqaf"
+    ],
+    "sale": [
+        "iibin"
+    ],
+    "selling": [
+        "iibin"
+    ],
+    "five hundred": [
+        "shan boqol"
+    ],
+    "herb": [
+        "dhir"
+    ],
+    "diabolism": [
+        "shaydaanimo"
+    ],
+    "satanism": [
+        "shaydaanimo"
+    ],
+    "liberty": [
+        "madaxbannaani",
+        "gobannimo",
+        "xorriyad"
+    ],
+    "brimstone": [
+        "salfar"
+    ],
+    "sulfur": [
+        "salfar"
+    ],
+    "sulphur": [
+        "salfar"
+    ],
+    "hound": [
+        "ey",
+        "eey"
+    ],
+    "dorsum": [
+        "dhabar"
+    ],
+    "strontium": [
+        "istoroontiyaam"
+    ],
+    "telephone": [
+        "taleefoon"
+    ],
+    "lane": [
+        "waddo",
+        "jid"
+    ],
+    "whisker": [
+        "shaarbo",
+        "gar"
+    ],
+    "morn": [
+        "subax"
+    ],
+    "banner": [
+        "calanka",
+        "calan"
+    ],
+    "colours": [
+        "calanka",
+        "calan"
+    ],
+    "ensign": [
+        "calanka",
+        "calan"
+    ],
+    "fortepiano": [
+        "biyaano"
+    ],
+    "piano": [
+        "biyaano"
+    ],
+    "pianoforte": [
+        "biyaano"
+    ],
+    "tee": [
+        "funaanad"
+    ],
+    "t-shirt": [
+        "funaanad"
+    ],
+    "t shirt": [
+        "funaanad"
+    ],
+    "football-jersey": [
+        "funaanad"
+    ],
+    "chromium": [
+        "koroomiyaam"
+    ],
+    "bloom": [
+        "ubax"
+    ],
+    "blossom": [
+        "ubax"
+    ],
+    "turtle": [
+        "diin"
+    ],
+    "mould": [
+        "tusmo"
+    ],
+    "pattern": [
+        "tusmo"
+    ],
+    "stencil": [
+        "tusmo"
+    ],
+    "template": [
+        "tusmo"
+    ],
+    "date palm": [
+        "timir"
+    ],
+    "warfare": [
+        "dagaal",
+        "xarbi"
+    ],
+    "canton": [
+        "Boosniya Heersigoviina"
+    ],
+    "opanak": [
+        "Boosniya Heersigoviina"
+    ],
+    "lungi": [
+        "Bangaala-Deesh"
+    ],
+    "people’s republic of bangladesh": [
+        "Bangaala-Deesh"
+    ],
+    "kurta": [
+        "Bangaala-Deesh"
+    ],
+    "yellowknife": [
+        "Canada"
+    ],
+    "bluenose": [
+        "Canada"
+    ],
+    "dresden": [
+        "Canada"
+    ],
+    "hull": [
+        "Canada"
+    ],
+    "baffin island": [
+        "Canada"
+    ],
+    "cadillac": [
+        "Canada"
+    ],
+    "saint charles": [
+        "Canada"
+    ],
+    "saint john’s": [
+        "Canada"
+    ],
+    "saskatoon": [
+        "Canada"
+    ],
+    "vulcan": [
+        "Canada"
+    ],
+    "dildo": [
+        "Canada"
+    ],
+    "medicine hat": [
+        "Canada"
+    ],
+    "moose jaw": [
+        "Canada"
+    ],
+    "st. catharines": [
+        "Canada"
+    ],
+    "swift current": [
+        "Canada"
+    ],
+    "st. john’s": [
+        "Canada"
+    ],
+    "hollywood north": [
+        "Canada"
+    ],
+    "manipogo": [
+        "Canada"
+    ],
+    "leamington": [
+        "Canada"
+    ],
+    "yarmouth": [
+        "Canada"
+    ],
+    "scarlem": [
+        "Canada"
+    ],
+    "red rocket": [
+        "Canada"
+    ],
+    "muddy york": [
+        "Canada"
+    ],
+    "igopogo": [
+        "Canada"
+    ],
+    "edmonchuk": [
+        "Canada"
+    ],
+    "parti quebecois": [
+        "Canada"
+    ],
+    "pilsen": [
+        "Jekoslafaakiya"
+    ],
+    "kölsch": [
+        "Jarmal"
+    ],
+    "aachen": [
+        "Jarmal"
+    ],
+    "berlinese": [
+        "Jarmal"
+    ],
+    "lavaret": [
+        "Jarmal"
+    ],
+    "leipzig": [
+        "Jarmal"
+    ],
+    "mainz": [
+        "Jarmal"
+    ],
+    "nuremberg": [
+        "Jarmal"
+    ],
+    "rostock": [
+        "Jarmal"
+    ],
+    "bavarian forest": [
+        "Jarmal"
+    ],
+    "meissen": [
+        "Jarmal"
+    ],
+    "regensburg": [
+        "Jarmal"
+    ],
+    "trier": [
+        "Jarmal"
+    ],
+    "ulm": [
+        "Jarmal"
+    ],
+    "saterland frisian": [
+        "Jarmal"
+    ],
+    "almayne": [
+        "Jarmal"
+    ],
+    "ruhr area": [
+        "Jarmal"
+    ],
+    "republic of djibouti": [
+        "Jabuuti"
+    ],
+    "federal democratic republic of ethiopia": [
+        "Itoobiya"
+    ],
+    "bangla": [
+        "Hindiya"
+    ],
+    "sikar": [
+        "Hindiya"
+    ],
+    "bombay": [
+        "Hindiya"
+    ],
+    "taj mahal": [
+        "Hindiya"
+    ],
+    "trivandrum": [
+        "Hindiya"
+    ],
+    "golconda": [
+        "Hindiya"
+    ],
+    "jammu": [
+        "Hindiya"
+    ],
+    "bhubaneswar": [
+        "Hindiya"
+    ],
+    "jodhpur": [
+        "Hindiya"
+    ],
+    "singh": [
+        "Hindiya"
+    ],
+    "dehradun": [
+        "Hindiya"
+    ],
+    "mofussil": [
+        "Hindiya"
+    ],
+    "lashkar": [
+        "Hindiya"
+    ],
+    "haora": [
+        "Hindiya"
+    ],
+    "anand": [
+        "Hindiya"
+    ],
+    "republic of kazakhstan": [
+        "Kasaakhistaan"
+    ],
+    "rupee": [
+        "Siirilaanka"
+    ],
+    "sarong": [
+        "Siirilaanka"
+    ],
+    "ceylon": [
+        "Siirilaanka"
+    ],
+    "prakash": [
+        "Siirilaanka"
+    ],
+    "test nation": [
+        "Siirilaanka"
+    ],
+    "holland": [
+        "Nederland"
+    ],
+    "dutchland": [
+        "Nederland"
+    ],
+    "haarlem": [
+        "Nederland"
+    ],
+    "kingdom of the netherlands": [
+        "Nederland"
+    ],
+    "low countries": [
+        "Nederland"
+    ],
+    "delftware": [
+        "Nederland"
+    ],
+    "russian federation": [
+        "Ruush"
+    ],
+    "rwandese republic": [
+        "Ruwanda"
+    ],
+    "northern sami": [
+        "Sweden"
+    ],
+    "swede": [
+        "Sweden"
+    ],
+    "dalecarlian": [
+        "Sweden"
+    ],
+    "istria": [
+        "Isloveeniya"
+    ],
+    "shilling": [
+        "Soomaaliya"
+    ],
+    "decapolis": [
+        "Suuriya"
+    ],
+    "syrian arab republic": [
+        "Suuriya"
+    ],
+    "kerebe": [
+        "Tansaaniya"
+    ],
+    "republic of zambia": [
+        "Saambiya"
+    ],
+    "dogon": [
+        "Afrika"
+    ],
+    "white man’s grave": [
+        "Afrika"
+    ],
+    "barn swallow": [
+        "Aasiya"
+    ],
+    "begetter": [
+        "aabo"
+    ],
+    "dad": [
+        "aabo"
+    ],
+    "daddy": [
+        "aabo"
+    ],
+    "fader": [
+        "aabo"
+    ],
+    "papa": [
+        "aabo"
+    ],
+    "parent": [
+        "aabo"
+    ],
+    "sire": [
+        "aabo"
+    ],
+    "lord": [
+        "aabo"
+    ],
+    "mahomet": [
+        "Muxammad",
+        "Muxamed",
+        "Maxamad",
+        "Maxamed",
+        "Muxamad"
+    ],
+    "mohammed": [
+        "Muxammad",
+        "Muxamed",
+        "Maxamad",
+        "Maxamed",
+        "Muxamad"
+    ],
+    "mahoma": [
+        "Muxammad",
+        "Muxamed",
+        "Maxamad",
+        "Maxamed",
+        "Muxamad"
+    ],
+    "muhammed": [
+        "Muxammad",
+        "Muxamed",
+        "Maxamad",
+        "Maxamed",
+        "Muxamad"
+    ],
+    "ginger": [
+        "sinjibiil"
+    ],
+    "sriracha": [
+        "toon"
+    ],
+    "pineapple": [
+        "cananaas"
+    ],
+    "apple tree": [
+        "tufaax"
+    ],
+    "apple-tree": [
+        "tufaax"
+    ],
+    "cholon": [
+        "Fiyetnaam"
+    ],
+    "nam": [
+        "Fiyetnaam"
+    ],
+    "spread eagle": [
+        "gorgor"
+    ],
+    "cock": [
+        "shimbir"
+    ],
+    "yesteryear": [
+        "shalay"
+    ],
+    "yore": [
+        "shalay"
+    ],
+    "days": [
+        "maalin"
+    ],
+    "eve": [
+        "fiid"
+    ],
+    "evenfall": [
+        "fiid"
+    ],
+    "eventide": [
+        "fiid"
+    ],
+    "nightfall": [
+        "fiid"
+    ],
+    "post meridiem": [
+        "fiid"
+    ],
+    "vesper": [
+        "fiid"
+    ],
+    "evetime": [
+        "fiid"
+    ],
+    "nighttime": [
+        "fiid"
+    ],
+    "nighttide": [
+        "fiid"
+    ],
+    "harvest time": [
+        "ogost"
+    ],
+    "alien": [
+        "xayawaan"
+    ],
+    "beastie": [
+        "xayawaan"
+    ],
+    "brute": [
+        "xayawaan"
+    ],
+    "creature": [
+        "xayawaan"
+    ],
+    "critter": [
+        "xayawaan"
+    ],
+    "fauna": [
+        "xayawaan"
+    ],
+    "organism": [
+        "xayawaan"
+    ],
+    "zooid": [
+        "xayawaan"
+    ],
+    "bullfrog": [
+        "rah"
+    ],
+    "helminth": [
+        "dixiri"
+    ],
+    "wasp": [
+        "shinni"
+    ],
+    "red squirrel": [
+        "dabagaale"
+    ],
+    "hippo": [
+        "jeer"
+    ],
+    "pachyderm": [
+        "jeer"
+    ],
+    "heifer": [
+        "sac"
+    ],
+    "camelopardalis": [
+        "geri"
+    ],
+    "bedstead": [
+        "sariir"
+    ],
+    "bunk": [
+        "sariir"
+    ],
+    "setting": [
+        "sariir"
+    ],
+    "sleeper": [
+        "sariir"
+    ],
+    "sleeping-place": [
+        "sariir"
+    ],
+    "socket": [
+        "sariir"
+    ],
+    "sleeping-accomodation": [
+        "sariir"
+    ],
+    "spin the bottle": [
+        "quraaradda carruurta lagu caanasiiyo"
+    ],
+    "vessel": [
+        "quraaradda carruurta lagu caanasiiyo"
+    ],
+    "bottleful": [
+        "quraaradda carruurta lagu caanasiiyo"
+    ],
+    "baby’s bottle": [
+        "quraaradda carruurta lagu caanasiiyo"
+    ],
+    "feeding bottle": [
+        "quraaradda carruurta lagu caanasiiyo"
+    ],
+    "baby bottle": [
+        "quraaradda carruurta lagu caanasiiyo"
+    ],
+    "besom": [
+        "xaaqin"
+    ],
+    "sweeping brush": [
+        "xaaqin"
+    ],
+    "brake drum": [
+        "durbaan"
+    ],
+    "jerrycan": [
+        "durbaan"
+    ],
+    "tambour": [
+        "durbaan"
+    ],
+    "fireplace": [
+        "dab"
+    ],
+    "hearth": [
+        "dab"
+    ],
+    "qat": [
+        "qaad"
+    ],
+    "teddy bear": [
+        "oorso"
+    ],
+    "stuffed animal": [
+        "oorso"
+    ],
+    "ursids": [
+        "oorso"
+    ],
+    "soft toy": [
+        "oorso"
+    ],
+    "water distribution system": [
+        "biyo"
+    ],
+    "pogonotrophy": [
+        "gar"
+    ],
+    "moustaches": [
+        "gar"
+    ],
+    "mustaches": [
+        "gar"
+    ],
+    "sideburns": [
+        "gar"
+    ],
+    "tache": [
+        "gar"
+    ],
+    "stache": [
+        "gar"
+    ],
+    "mesenchyme": [
+        "laf"
+    ],
+    "os": [
+        "laf"
+    ],
+    "milk tooth": [
+        "ilig"
+    ],
+    "teeth": [
+        "ilig"
+    ],
+    "baby tooth": [
+        "ilig"
+    ],
+    "glucokinase": [
+        "ganac"
+    ],
+    "arithmetic": [
+        "xisaab"
+    ],
+    "math": [
+        "xisaab"
+    ],
+    "maths": [
+        "xisaab"
+    ],
+    "exact science": [
+        "xisaab"
+    ],
+    "encyclopaedia": [
+        "qaamuus"
+    ],
+    "lexicon": [
+        "qaamuus"
+    ],
+    "abc": [
+        "alifbeeto"
+    ],
+    "alphabet": [
+        "alifbeeto"
+    ],
+    "basics": [
+        "alifbeeto"
+    ],
+    "fundamentals": [
+        "alifbeeto"
+    ],
+    "rudiments": [
+        "alifbeeto"
+    ],
+    "abc book": [
+        "alifbeeto"
+    ],
+    "abecedarium": [
+        "alifbeeto"
+    ],
+    "forro": [
+        "af"
+    ],
+    "natural language": [
+        "af"
+    ],
+    "vernacular": [
+        "af"
+    ],
+    "englishman": [
+        "Ingriisi"
+    ],
+    "dinner": [
+        "quraac"
+    ],
+    "breakfast": [
+        "quraac"
+    ],
+    "breakie": [
+        "quraac"
+    ],
+    "nightshade": [
+        "bataato"
+    ],
+    "root vegetable": [
+        "bataato"
+    ],
+    "spud": [
+        "bataato"
+    ],
+    "yam": [
+        "bataato"
+    ],
+    "aloo": [
+        "bataato"
+    ],
+    "panipuri": [
+        "bataato"
+    ],
+    "ananas": [
+        "cananaas"
+    ],
+    "piccalilli": [
+        "khal"
+    ],
+    "salmagundi": [
+        "khal"
+    ],
+    "eisel": [
+        "khal"
+    ],
+    "malt liquor": [
+        "biir"
+    ],
+    "brewski": [
+        "biir"
+    ],
+    "valkyrie": [
+        "biir"
+    ],
+    "kangaroo piss": [
+        "biir"
+    ],
+    "amber fluid": [
+        "biir"
+    ],
+    "neck oil": [
+        "biir"
+    ],
+    "draught": [
+        "biir"
+    ],
+    "yill": [
+        "biir"
+    ],
+    "liquid": [
+        "biyo",
+        "waraabin"
+    ],
+    "h2o": [
+        "biyo",
+        "waraabin"
+    ],
+    "acoma": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "oviedo": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "san juan bautista": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "santa clara": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "hahira": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "peachtree city": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "dayton": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "decatur": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "huntington": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "parkersburg": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "skagway": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "thousand oaks": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "new bedford": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "usa": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "weirton": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "wheeling": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "quitman": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "fairmont": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "pittsfield": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "valdosta": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "hurricane": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "clarksburg": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "fall river": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "fort yukon": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "north andover": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "warner robins": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "utian": [
+        "Qaramada Midoobey ee Maraykanka"
+    ],
+    "chorography": [
+        "magaalo"
+    ],
+    "hometown": [
+        "magaalo"
+    ],
+    "kuwait city": [
+        "Kuwayt"
+    ],
+    "state of kuwait": [
+        "Kuwayt"
+    ],
+    "riverbed": [
+        "sariir"
+    ],
+    "bottom of the water": [
+        "sariir"
+    ],
+    "water body": [
+        "biyo"
+    ],
+    "body of water": [
+        "biyo"
+    ],
+    "pacific": [
+        "Badweeynta Baasifik"
+    ],
+    "mohammedan": [
+        "muslim"
+    ],
+    "mahometan": [
+        "muslim"
+    ],
+    "furtively": [
+        "sir"
+    ],
+    "secretly": [
+        "sir"
+    ],
+    "stealthily": [
+        "sir"
+    ],
+    "akan": [
+        "Akan"
+    ],
+    "american english": [
+        "Ingiriisi (Maraykan)"
+    ],
+    "european spanish": [
+        "Isbaanish (Isbayn)"
+    ],
+    "hausa": [
+        "Hawsa"
+    ],
+    "igbo": [
+        "Igbo"
+    ],
+    "kyrgyz": [
+        "Kirgiis"
+    ],
+    "burmese": [
+        "Burmese"
+    ],
+    "myanmar language": [
+        "Burmese"
+    ],
+    "european portuguese": [
+        "Boortaqiis (Boortuqaal)"
+    ],
+    "kinyarwanda": [
+        "Rwanda"
+    ],
+    "unknown language": [
+        "Af aan la aqoon ama aan sax ahayn"
+    ],
+    "yoruba": [
+        "Yoruuba"
+    ],
+    "unwritten": [
+        "Aan la qorin"
+    ],
+    "unknown script": [
+        "Far aan la aqoon amase aan saxnayn"
+    ],
+    "currency": [
+        "Lacag"
+    ],
+    "hebrew calendar": [
+        "Habeentiriska yuhuudda"
+    ],
+    "islamic calendar": [
+        "Habeentiriska islaamka"
+    ],
+    "japanese calendar": [
+        "Habeentiriska jabbaanka"
+    ],
+    "jan": [
+        "Kob"
+    ],
+    "feb": [
+        "Lab"
+    ],
+    "mar": [
+        "Sad"
+    ],
+    "apr": [
+        "Afr"
+    ],
+    "jun": [
+        "Lix"
+    ],
+    "jul": [
+        "Tod"
+    ],
+    "aug": [
+        "Sid"
+    ],
+    "sep": [
+        "Sag"
+    ],
+    "oct": [
+        "Tob"
+    ],
+    "nov": [
+        "KIT"
+    ],
+    "dec": [
+        "LIT"
+    ],
+    "j": [
+        "L",
+        "T",
+        "K"
+    ],
+    "f": [
+        "J",
+        "L"
+    ],
+    "m": [
+        "I",
+        "S"
+    ],
+    "a": [
+        "S",
+        "A"
+    ],
+    "s": [
+        "S",
+        "A"
+    ],
+    "o": [
+        "T"
+    ],
+    "n": [
+        "K"
+    ],
+    "d": [
+        "L"
+    ],
+    "mon": [
+        "Isn"
+    ],
+    "tue": [
+        "Tal"
+    ],
+    "wed": [
+        "Arb"
+    ],
+    "thu": [
+        "Kha"
+    ],
+    "fri": [
+        "Jim"
+    ],
+    "sat": [
+        "Sab"
+    ],
+    "t": [
+        "T",
+        "K"
+    ],
+    "w": [
+        "A"
+    ],
+    "q1": [
+        "R1"
+    ],
+    "q2": [
+        "R2"
+    ],
+    "q3": [
+        "R3"
+    ],
+    "q4": [
+        "R4"
+    ],
+    "1st quarter": [
+        "Rubaca 1aad"
+    ],
+    "2nd quarter": [
+        "Rubaca 2aad"
+    ],
+    "3rd quarter": [
+        "Rubaca 3aad"
+    ],
+    "4th quarter": [
+        "Rubaca 4aad"
+    ],
+    "am": [
+        "sn."
+    ],
+    "pm": [
+        "gn."
+    ],
+    "before christ": [
+        "Ciise ka hor (CS)"
+    ],
+    "before common era": [
+        "Ciise ka hor (CS)"
+    ],
+    "common era": [
+        "Ciise ka dib (CS)"
+    ],
+    "anno domini": [
+        "Ciise ka dib (CS)"
+    ],
+    "bc": [
+        "CK"
+    ],
+    "bce": [
+        "CK"
+    ],
+    "ad": [
+        "CD"
+    ],
+    "ce": [
+        "CD"
+    ],
+    "era": [
+        "Qarni"
+    ],
+    "day of the week": [
+        "Maalinta toddobaadka"
+    ],
+    "am/pm": [
+        "sn./gn."
+    ],
+    "time zone": [
+        "Xadka waqtiga"
+    ],
+    ".": [
+        ","
+    ],
+    ",": [
+        "."
+    ],
+    "djiboutian franc": [
+        "Faran Jabbuuti"
+    ],
+    "ethiopian birr": [
+        "Birta Itoobbiya"
+    ],
+    "euro": [
+        "Yuuroo"
+    ],
+    "saudi riyal": [
+        "Riyaalka Sacuudiga"
+    ],
+    "somali shilling": [
+        "Shilin soomaali"
+    ],
+    "tanzanian shilling": [
+        "Shilin Tansaani"
+    ],
+    "us dollar": [
+        "Doollar maraykan"
+    ],
+    "unknown currency": [
+        "Lacag aan la qoon ama aan saxnayn"
+    ],
+    "yes:y": [
+        "haa:h"
+    ],
+    "no:n": [
+        "maya:m"
+    ]
+}

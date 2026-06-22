@@ -36,7 +36,7 @@ logs/
 *.log
 
 # Dataset artifacts (downloaded or preprocessed)
-data/
+# data/
 
 # Local config/cache
 config/

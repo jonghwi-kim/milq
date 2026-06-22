@@ -14,7 +14,6 @@ TARGET_LANG_CODE="$2"
 
 DATA_ROOT="./data/msmarco"
 INPUT_FILE="$DATA_ROOT/english/english_queries.tsv"
-INPUT_FILE=/home/jonghwikim/workspace/milq/data/neuclir/zho/eng_queries_concat.tsv
 OUTPUT_DIR="$DATA_ROOT/$TARGET_LANG"
 NUM_GPUS=1
 MODEL_NAME="facebook/nllb-200-3.3B"

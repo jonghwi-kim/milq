@@ -52,6 +52,10 @@ uv venv --python 3.10
 uv sync
 ```
 
+The ColBERT-X retriever (the `colbert` module used by the training/eval scripts) is installed from the `plaid-x` PyPI package — no submodule checkout is required.
+
+> **System dependency:** `pyserini` (used for the BM25 / Contriever baselines) requires a **JDK (11 or 21)** on `PATH`. `uv` does not provide a JVM, so install one separately (e.g. `apt install openjdk-21-jdk`) if you run those baselines.
+
 ### 2. Test Data Preparation
 
 **CLEF Test Suite** ([ELRA-E0008](https://catalog.elra.info/en-us/repository/browse/ELRA-E0008/)) - Registration and purchase required
@@ -73,6 +77,23 @@ bash scripts/download_msmarco.sh ./data/msmarco
 
 This downloads MS MARCO (en), mMARCO (fr, de), NeuMARCO (fa, zh, ru), plus teacher scores from an mt5-xxl cross-encoder.
 
+All distillation models are trained on MS MARCO (or its translations); the same English-based teacher scores align across languages because the translated collections/queries preserve the original MS MARCO IDs. The per-language training-data sources are:
+
+| Component | Source | Used by |
+|---|---|---|
+| English queries | MS MARCO `queries.train.tsv` | Cross-Distill (EN→XX) |
+| English collection | MS MARCO `collection.tar.gz` | Mono-Distill (EN→EN) |
+| French / German queries & collection | mMARCO ([unicamp-dl/mmarco](https://huggingface.co/datasets/unicamp-dl/mmarco)) | Mono-/Cross-Distill |
+| Chinese / Russian queries | mMARCO ([unicamp-dl/mmarco](https://huggingface.co/datasets/unicamp-dl/mmarco)) | Mono-Distill (XX→XX) |
+| Farsi queries | tdist ([hltcoe/tdist-msmarco-scores](https://huggingface.co/datasets/hltcoe/tdist-msmarco-scores), `msmarco.train.query.fas.tsv.gz`) | Mono-Distill (XX→XX) |
+| Farsi / Chinese / Russian collection | NeuMARCO ([neuclir/neumarco](https://huggingface.co/datasets/neuclir/neumarco), Sockeye-translated MS MARCO) | Mono-/Cross-Distill |
+| Swahili / Somali / Finnish queries | generated via NLLB-200 (see *Translate additional languages*) | Mono-/Cross-Distill |
+| Teacher scores | tdist `mt5xxl-monot5-mmarco-engeng.jsonl` (mt5-xxl monoT5 cross-encoder) | all distillation models (KD) |
+
+For the **NeuCLIR** document languages (`zho`, `fas`, `rus`), the training collection is the NeuMARCO (translated MS MARCO) version — *not* the NeuCLIR test documents, which are used only at evaluation. **Mono-Distill** and **Cross-Distill** differ solely in the query language: Mono-Distill uses native queries (e.g. Chinese), Cross-Distill uses English queries; both share the same native collection and teacher scores.
+
+> **Note:** training scripts use full language names (`chinese`, `farsi`, `russian`), while the NeuCLIR eval script uses ISO codes (`zho`, `fas`, `rus`). Persian is `farsi` in training and `fas` in evaluation.
+
 **Translate additional languages:**
 
 ```bash
@@ -87,7 +108,7 @@ For languages without an existing translated MS MARCO version, we directly gener
 
 ```bash
 bash scripts/codeswitch.sh english chinese MUSE/en-zh.json
-bash scripts/codeswitch.sh english swahili PanLex/eng-swh.json
+bash scripts/codeswitch.sh english swahili PanLex/eng_swh.json
 ```
 
 Mixed-language queries are generated via lexicon-based code-switching. All lexicon files are available under `data/lexicon`.
@@ -118,16 +139,36 @@ Checkpoints saved to `experiments/milq/none/<query_lang>_<doc_lang>/...`.
 
 ### 4. Evaluation
 
+**MiLQ mixed-language queries (MQIR):**
+
+The MiLQ mixed-language queries are distributed separately through **ELRA** ([ELRA-E0047](https://catalog.elra.info/en-us/repository/browse/ELRA-E0047/)); the preprocessing scripts above only produce the *native* and *English* queries from CLEF/NeuCLIR. To evaluate the MQIR scenario, obtain the MiLQ package and make its mixed queries available to the eval script below.
+
+The eval script reads queries from `<query_lang>_queries_concat.tsv` in the document-language directory. So place/rename the MiLQ mixed queries to follow that convention, assigning a `<query_lang>` label of the form `eng_<doc_lang>` (e.g. `eng_zho`) to keep them distinct from the native (`<doc_lang>`) and English (`eng`) queries:
+
+```
+data/neuclir/<doc_lang>/eng_<doc_lang>_queries_concat.tsv   # e.g. data/neuclir/zho/eng_zho_queries_concat.tsv
+```
+
+(`eng_zho` here is the label *you* assign; the exact filenames inside the ELRA package may differ and may need renaming.)
+
 **Index and Search with ColBERT-X:**
 
 ```bash
+bash scripts/index_search_colbert.sh <query_lang> <doc_lang>
+
+# CLIR  (English query -> native doc):   query_lang=eng
 bash scripts/index_search_colbert.sh eng zho
+# MonoIR (native query -> native doc):   query_lang=<doc_lang>
+bash scripts/index_search_colbert.sh zho zho
+# MQIR  (mixed query -> native doc):     query_lang=eng_<doc_lang>
+bash scripts/index_search_colbert.sh eng_zho zho
 ```
 
 Arguments:
-- `<query_lang>`: Query language (ex. `eng_zho`)
+- `<query_lang>`: Query-file label — `eng` (CLIR), `<doc_lang>` (MonoIR), or `eng_<doc_lang>` (MQIR). Selects `<query_lang>_queries_concat.tsv`.
 - `<doc_lang>`: Document language (ex. `fas`, `zho`, `rus`)
 
+> **Note:** `index_search_colbert.sh` currently wires up **NeuCLIR** paths only (`fas`, `zho`, `rus`). Running MQIR/CLIR/MonoIR for the **CLEF** languages (`sw`, `so`, `fi`, `de`, `fr`) requires adapting the script to the CLEF file layout documented below.
 
 **NeuCLIR:**
   - Collection: `data/neuclir/<doc_lang>/<doc_lang>_passages_xlm-roberta-large_180_90.tsv`
