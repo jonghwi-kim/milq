@@ -62,6 +62,11 @@ def preprocess_topics_to_queries(
             topic_id = data.get("topic_id", "")
             
             for topic in data.get("topics", []):
+                # Each non-English topic has both a human and a Google translation under
+                # the same lang code; native (MonoIR) queries must be the human one.
+                if topic.get("source") == "google translation":
+                    continue
+
                 lang = topic.get("lang", "")
                 if lang not in topics_by_lang:
                     topics_by_lang[lang] = {}
