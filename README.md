@@ -168,6 +168,16 @@ Arguments:
 - `<query_lang>`: Query-file label — `eng` (CLIR), `<doc_lang>` (MonoIR), or `eng_<doc_lang>` (MQIR). Selects `<query_lang>_queries_concat.tsv`.
 - `<doc_lang>`: Document language (ex. `fas`, `zho`, `rus`)
 
+**Example: same index, different query conditions.** `<query_lang>` only selects the query file, while `<doc_lang>` selects the collection, qrels, and index. With the same model checkpoint (`CHECKPOINT` in `scripts/index_search_colbert.sh`), all three runs below search the same Chinese index, so only the query condition changes:
+
+| Scenario | Query title | `<query_lang>` | `<doc_lang>` | Index name |
+|---|---|---|---|---|
+| MQIR | `Bamiyan 大佛像` | `eng_zho` | `zho` | `zho_<checkpoint>_1bits` |
+| MonoIR | `巴米揚的大佛像` | `zho` | `zho` | `zho_<checkpoint>_1bits` |
+| CLIR | `Buddhas of Bamiyan` | `eng` | `zho` | `zho_<checkpoint>_1bits` |
+
+The queries (NeuCLIR topic 129) are from [Figure 5 of our paper](https://aclanthology.org/2025.emnlp-main.1153.pdf#page=10). Only titles are shown; the `*_queries_concat.tsv` files contain the title followed by the description.
+
 > **Note:** `index_search_colbert.sh` currently wires up **NeuCLIR** paths only (`fas`, `zho`, `rus`). Running MQIR/CLIR/MonoIR for the **CLEF** languages (`sw`, `so`, `fi`, `de`, `fr`) requires adapting the script to the CLEF file layout documented below.
 
 **NeuCLIR:**
